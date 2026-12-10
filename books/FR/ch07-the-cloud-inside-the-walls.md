@@ -1,0 +1,113 @@
+# Chapitre 7 --- Le nuage dans les murs
+
+Paolo Valli m'emmène par un escalier de service derrière le magasin d'outils chez Officine Valli, à Brescia, à 11h20 un mardi de février, et ouvre une porte en acier avec une clé qu'il garde accrochée à un crochet dans son bureau. L'escalier est étroit et la peinture de la main courante s'est usée jusqu'au métal au milieu, là où quarante ans de mains l'ont tenue. En bas, il y a un palier, un extincteur, et une odeur que je reconnais immédiatement : béton froid, poussière et l'ozone ténu d'une salle de batteries.
+
+La pièce fait environ neuf mètres carrés. Quatre baies se dressent contre le mur du fond, et les ventilateurs qu'elles contiennent produisent un bruit semblable à une douche lointaine. À côté des baies se trouve un onduleur de la taille d'une armoire, avec un petit écran vert qui indique la charge dans une police de caractères que personne n'a mise à jour depuis les années quatre-vingt-dix. Au-dessus de la porte, un cylindre rouge de la longueur de mon bras est boulonné au mur, et son manomètre est dans le vert. La température est de vingt et un degrés, et c'est la seule pièce du bâtiment où la température ne change jamais.
+
+Sur la porte, à hauteur des yeux, se trouve une carte plastifiée. Elle porte deux noms et deux numéros de téléphone, imprimés dans une police de caractères grande et calme, le genre qu'une personne choisit lorsqu'elle s'attend à ce que le lecteur soit pressé. J'ai déjà vu cette carte, sur la porte d'un placard au bout d'un couloir dans une verrerie de la province de Bergame, et j'en suis venu à la considérer comme le document le plus honnête de la fabrication italienne. Elle dit, en huit mots, que la mémoire de l'entreprise dépend de deux personnes qui pourraient être en vacances.
+
+Paolo se tient dans l'embrasure de la porte, les mains dans les poches, et me laisse regarder. La première baie contient l'ERP, la deuxième contient le serveur de fichiers où vivent les dessins, la troisième contient un boîtier de stockage en réseau avec huit ans de données de machines, et la quatrième contient les sauvegardes, qui sont également copiées sur un disque qu'il ramène chez lui le vendredi. Sur le dessus de la troisième baie se trouve une petite boîte grise avec un voyant vert, et quand je lui demande ce qu'elle fait, il répond : « L'assistance à distance. Le contrat de maintenance. » Il le dit sur le ton d'un homme décrivant le compteur de gaz.
+
+« Combien de fois descendez-vous ici ? » lui demandé-je.
+
+Il réfléchit. « Deux fois par an. Quand le comptable a besoin de la sauvegarde, et quand quelque chose se casse. »
+
+La pièce est les mètres carrés les plus précieux de l'entreprise. Les machines à l'étage valent plus, de la même manière qu'une maison vaut plus que le titre de propriété, mais c'est le titre qui rend la maison vôtre. Tout ce qu'Officine Valli sait --- quel outil a usiné quelle commande, quel client paie en retard, quelle révision de quel dessin est allée sur quelle machine, à quoi ressemblent les cinq dernières années d'heures de broche --- est dans ces quatre baies, derrière une porte verrouillée par une clé qui pend à un crochet dans un bureau où les femmes de ménage vont aussi.
+
+C'est le premier fait de ce chapitre, et ce n'est pas un fait technologique. Le savoir d'une usine vit dans une pièce que personne ne visite, et la raison pour laquelle personne ne visite est que la pièce fonctionne. Une pièce qui fonctionne est une pièce qui disparaît.
+
+## La pièce que personne ne visite
+
+Il y a une économie de cette négligence, et il vaut la peine de l'énoncer clairement, car elle explique pourquoi les vingt prochaines années du logiciel de fabrication se joueront dans un sous-sol.
+
+Une entreprise comme Officine Valli dépensera deux millions d'euros pour un centre d'usinage sans réunion, parce qu'un centre d'usinage fait des copeaux et les copeaux sont du chiffre d'affaires. Elle dépensera trente mille euros pour la pièce du sous-sol après trois réunions, parce que la pièce ne produit rien. La pièce est un centre de coûts dans les comptes et une condition d'existence dans la réalité, et les comptes n'ont jamais eu de ligne pour les conditions d'existence. Alors la pièce obtient les baies les moins chères, le deuxième meilleur commutateur, et un onduleur dimensionné pour une charge plus petite en 2014 et qui bippe une fois par mois depuis lors.
+
+La négligence est rationnelle, et c'est aussi la raison pour laquelle la pièce est sur le point de devenir l'espace le plus contesté de l'usine. Il y a dix ans, la pièce était fermée. Elle avait une porte, la clé était sur le crochet, et la seule façon dont les données en sortaient était sur un disque que Paolo portait au comptable. Puis, une fibre à la fois, la pièce a acquis une deuxième porte. La boîte d'assistance à distance. La sauvegarde vers un service cloud que le précédent consultant informatique a installé et n'a pas documenté. Le tableau de bord qu'un fournisseur a installé, qui lit depuis l'historien et écrit sur un serveur à Francfort. Le compte de messagerie qui transfère les rapports de production sur trois téléphones.
+
+Chacune de ces portes a été ouverte pour une bonne raison, par une personne qui résolvait un problème cet après-midi-là. Personne n'a dessiné le bâtiment avec toutes les portes dessus. Il n'y a pas de dessin. C'est la condition de l'usine privée en 2026 : une pièce pleine de tout ce qu'elle sait, avec un nombre de sorties que personne n'a comptées, et une carte plastifiée qui vous dit qui appeler quand l'une d'elles se révèle être une erreur.
+
+La question que ce chapitre pose n'est pas de savoir si l'usine devrait avoir un cloud. C'est où le cloud devrait être, et qui détient la clé.
+
+## Ce que vaut la recette
+
+En juin 2013, j'étais dans un hôtel à Bologne, pour une mission qui n'avait rien à voir avec tout cela, et je lisais les journaux comme on les lit dans un hôtel : tard, au bar, avec le son coupé sur une télévision montée trop haut. L'histoire de la semaine était les révélations d'un ancien contractant de la National Security Agency américaine, et les programmes avaient des noms qui semblaient être des meubles : PRISM, qui fonctionnait depuis 2007, et l'article 702 du Foreign Intelligence Surveillance Act, qui était loi depuis 2008. The Guardian et The Washington Post ont publié les documents. L'année suivante, les deux journaux ont partagé un prix Pulitzer pour ce travail.
+
+Je me souviens de l'argument qui a suivi, et je me souviens d'avoir pensé qu'il était mené dans la mauvaise monnaie. L'argument portait sur les e-mails, sur les métadonnées, sur qui a appelé qui. L'e-mail est la chose la moins précieuse qu'une usine possède. Une fuite d'e-mails est embarrassante pendant une semaine. Elle contient une négociation, une plainte, une blague sur un client, et rien de tout cela n'est l'entreprise.
+
+L'entreprise est dans l'autre pièce. C'est la recette : la courbe de température du four de recuit, le ratio de calcin qui maintient le four stable, la pression à laquelle le filetage d'un bouchon se forme sans bavure, la séquence d'ajouts dans un réacteur que personne en dehors de l'usine n'a jamais écrite dans cet ordre. C'est la liste des clients avec les prix et le comportement de paiement associés. C'est le dossier de lot, qui dans une usine pharmaceutique est un document légal et dans une usine agroalimentaire fait la différence entre un rappel et un mauvais après-midi. C'est la courbe de rendement sur une ligne de modules de puissance à Catane, qui représente onze années d'expériences et vaut plus, par mégaoctet, que tout ce que l'entreprise possède.
+
+Une recette diffère d'un secret d'une manière importante. Un secret peut être gardé dans une seule tête. Une recette doit être écrite pour être utilisée, et elle doit être écrite dans un endroit où quatre cents personnes peuvent y accéder, et l'endroit où quatre cents personnes peuvent y accéder est une base de données, et la base de données est dans une pièce avec une porte.
+
+C'est pourquoi la question du cloud n'est pas une question d'ordinateurs. C'est la question de qui peut lire la recette, et la réponse doit être disponible sans avocat. C'est ce que signifie la souveraineté dans une usine, et cela n'a rien à voir avec les drapeaux. Cela signifie que lorsqu'un client demande où sont les données, et qu'un régulateur demande qui a accès, et qu'un auditeur demande ce qui est arrivé à l'enregistrement entre mars et juin, quelqu'un dans le bâtiment peut répondre en une phrase. Si la réponse nécessite un appel au service juridique d'un fournisseur, l'entreprise a déjà perdu quelque chose qu'elle ne peut pas racheter.
+
+## Trois attaques et ce qu'elles ont enseigné
+
+La deuxième raison pour laquelle la pièce importe est que les portes qui ont été ouvertes pour la commodité sont aussi les portes qui s'ouvrent depuis l'extérieur.
+
+J'ai participé une fois à un exercice de simulation dans une usine de la Vénétie, dans une salle de réunion avec un projecteur et un plateau de biscuits, où un consultant a posé une question simple à l'assemblée : internet est coupé pendant une semaine, qu'est-ce qui s'arrête ? Le directeur de l'usine a dit que la ligne tourne. Le responsable de la maintenance a dit que la ligne tourne pendant quatre jours si les pièces de rechange sont dans l'armoire. Le responsable logistique n'a rien dit pendant un moment, puis a dit que mercredi personne ne saurait quoi expédier, parce que les instructions d'expédition venaient de l'ERP, et que l'ERP était à Francfort.
+
+Cette réponse est toute la leçon. L'usine peut fabriquer des choses sans internet. Elle ne peut pas décider quoi fabriquer, pour qui, à quel prix, et avec quels documents. La partie de l'usine qui vit dans le cloud n'est pas les machines. C'est l'intention.
+
+L'histoire des quinze dernières années est une histoire de cette intention attaquée.
+
+En 2010, le monde a découvert Stuxnet, un logiciel qui était parvenu à pénétrer dans une usine d'enrichissement d'uranium et avait ordonné à un ensemble de centrifugeuses de tourner à une vitesse qui les détruirait, tout en signalant à la salle de contrôle que tout était normal. Ce fut le premier cas largement étudié d'une arme qui attaquait un système de contrôle plutôt qu'un ordinateur, et cela a réglé un débat que l'industrie de l'automatisation menait avec elle-même depuis les années 1990. Un système de contrôle est une cible. L'air gap est une histoire que nous nous sommes racontée.
+
+En juin 2017, NotPetya a traversé le réseau d'une compagnie maritime en quelques heures. Maersk a perdu une grande partie de son infrastructure informatique — serveurs, terminaux, les systèmes qui réservent des conteneurs et impriment les connaissements — et a dû les reconstruire à partir de sauvegardes et de papier. L'estimation du coût par l'entreprise elle-même s'élevait à plusieurs centaines de millions de dollars. Ce qui est instructif chez NotPetya, ce n'est pas le logiciel malveillant. C'est que le rétablissement de l'entreprise dépendait d'un seul contrôleur de domaine dans un bureau éloigné qui se trouvait être hors ligne, et du fait que quelqu'un avait testé une sauvegarde. Le plan de reprise après sinistre était une pièce, une liste de noms, et une décision prise par des personnes qui s'étaient entraînées.
+
+En mai 2021, une compagnie de pipelines aux États-Unis a arrêté huit mille huit cent cinquante kilomètres de tuyaux après une attaque par rançongiciel sur son réseau d'entreprise. Le pipeline lui-même n'a pas été endommagé. Le système de facturation l'a été. Une rançon a été payée, une partie a été récupérée plus tard, et pendant plusieurs jours, des conducteurs dans le Sud-Est ont fait la queue aux stations-service parce qu'un pays avait construit une chaîne d'approvisionnement physique par-dessus un système de facturation.
+
+Trois attaques, trois leçons, et la troisième est celle qui importe pour une usine. La surface d'attaque n'est pas la machine. C'est la connexion entre la machine et l'intention, et cette connexion a été ajoutée une commodité à la fois, par des personnes qui résolvaient un problème cet après-midi-là.
+
+## La forme du cloud
+
+Alors le cloud industriel privé commence, en pratique, avec un dessin que personne n'a jamais fait : la carte de chaque porte sortant du sous-sol.
+
+L'architecture qui découle de la carte n'est pas exotique. En bas, une passerelle périphérique se trouve dans l'usine, du côté OT d'un pare-feu, et parle les langues des machines : Modbus, OPC UA, tout ce que les automates programmables offriront. La passerelle met en mémoire tampon. Elle conserve soixante-douze heures de données sur un disque local, et elle conserve la dernière bonne version de chaque recette et de chaque instruction de travail, de sorte que si le lien vers le cloud échoue à deux heures du matin, la ligne peut encore recevoir l'ordre de ce qu'elle doit fabriquer. La passerelle est la partie du cloud qui vit à l'intérieur des murs, et c'est la partie qui ne doit jamais dépendre de celle qui ne le fait pas.
+
+Au-dessus de la passerelle, le cloud privé : un petit cluster, trois nœuds et une base de données, fonctionnant dans le sous-sol ou dans un centre de colocation à quelques kilomètres, avec une seconde copie dans un autre bâtiment. Des conteneurs, orchestrés par Kubernetes, de sorte qu'un service puisse être déplacé d'un nœud à un autre sans que personne ne s'en aperçoive, et de sorte qu'une mise à jour soit un remplacement progressif plutôt qu'un samedi soir. Le cluster n'est pas une mode. C'est une façon de construire un système qui peut être réparé par une personne à trois heures du matin, ce qui est le seul test d'infrastructure qui ait jamais compté.
+
+Entre les parties, TLS mutuel. Chaque service présente un certificat, et chaque service vérifie le certificat de celui avec qui il communique, dans les deux sens. C'est un petit fait technique avec une grande conséquence organisationnelle : il n'y a pas d'appelant anonyme à l'intérieur du système. Un service qui ne peut pas prouver ce qu'il est n'obtient pas de réponse, ce qui signifie qu'un conteneur compromis ne peut pas demander silencieusement à l'historien huit ans de données de four.
+
+Autour de tout cela, la segmentation, au sens de l'IEC 62443, la série de normes pour la sécurité des systèmes d'automatisation et de contrôle industriels. La partie qui s'applique à un produit comme celui-ci est la 62443-4-1, qui concerne la façon dont le logiciel est construit — modélisation des menaces, développement sécurisé, un processus de correctifs — et la partie qui s'applique à l'usine est la 62443-3-3, qui concerne les zones, les conduits et les niveaux de sécurité. Le vocabulaire est bureaucratique et l'idée est simple : le réseau de contrôle est une zone, le réseau d'entreprise est une autre zone, et les seules choses qui traversent entre elles sont les choses que quelqu'un a écrites et approuvées.
+
+![Diagramme](../../assets/diagrams/d07-private-cloud.FR.svg)
+
+La raison pour laquelle tout cela vaut la peine est une propriété que l'industrie appelle la gravité des données, une expression qui circule depuis environ 2010. Les données sont lourdes. Elles s'accumulent là où elles sont produites, et elles deviennent plus lourdes à mesure qu'elles s'accumulent, parce que chaque nouvelle analyse veut l'historique qui est déjà là. Un modèle est léger. Le modèle qui lit une courbe de four fait quelques gigaoctets ; la courbe elle-même, provenant de quatorze cents capteurs échantillonnés une fois par seconde, est de cent vingt millions de nombres par jour, et huit ans de cela représente une pièce.
+
+Il y a donc deux façons de les réunir. Vous pouvez envoyer les données au modèle, ce qui signifie une ligne louée, un accord juridique, une copie dont vous ne contrôlez plus rien, et une facture mensuelle qui augmente avec l'historique que vous conservez. Ou vous pouvez envoyer le modèle aux données, ce qui signifie un téléchargement et une mise à jour. La première est ce que la dernière décennie du logiciel industriel a fait, parce qu'il était plus facile de vendre un abonnement que d'installer un cluster. La seconde est ce qu'une usine fait lorsqu'elle a compris que son histoire est l'actif.
+
+La frontière IT/OT, dans cette architecture, n'est pas une préférence informatique. C'est une frontière de sécurité. D'un côté, un système qui peut arrêter une machine. De l'autre, un système qui peut envoyer un e-mail. Les deux doivent pouvoir échanger un ensemble spécifique et énuméré de messages, et rien d'autre, parce que le mode de défaillance d'un réseau de contrôle se mesure en blessures et le mode de défaillance d'un réseau d'entreprise se mesure en factures. Chaque schéma d'architecture que j'ai vu qui a ignoré cette distinction l'a finalement acquise, généralement après un incident.
+
+## L'objection sur la compétence
+
+L'objection est la plus forte du chapitre, et elle vient du meilleur directeur informatique que je connaisse, autour d'un café, avec cette platitude particulière d'un homme qui a nettoyé après les projets des autres.
+
+« Notre sous-sol n'est pas un cloud. Un cloud public a plus d'ingénieurs en sécurité que nous n'avons d'employés. Si vous mettez les données de l'usine dans une pièce avec une clé sur un crochet, vous ne l'avez pas rendue souveraine. Vous en avez fait une cible avec une serrure qu'une femme de ménage peut ouvrir. »
+
+Il a raison à propos de la pièce. Un sous-sol mal géré est pire qu'un cloud public bien géré, et la plupart des sous-sols sont mal gérés, parce que la personne qui les gère gère aussi l'ERP, les téléphones et l'imprimante du deuxième étage. Le mode de défaillance du cloud privé n'est pas l'attaque. C'est la négligence : la sauvegarde qui n'a jamais été restaurée, le certificat qui a expiré en mars, le commutateur avec le voyant orange que tout le monde a décidé d'ignorer.
+
+Trois choses répondent à l'objection, et aucune n'est un slogan.
+
+La première est que la question n'est pas où sont les fils. C'est qui détient les clés et qui peut être contraint de les remettre. Un fournisseur de cloud public est une entreprise dans une juridiction, soumise à la loi de cette juridiction, et la recette d'une usine est un document commercial qu'un tribunal peut ordonner de produire. Ce n'est pas une critique du fournisseur. C'est une description de l'arrangement, et un directeur d'usine qui ne l'a pas lue n'a pas pris de décision ; il a accepté un défaut.
+
+La deuxième est que le cloud privé, bien fait, n'est pas quelque chose qu'une usine construit seule. C'est un petit nombre de modèles durcis, installés et maintenus par quelqu'un qui le fait chaque semaine, avec le nom de l'usine sur le contrat et les gens de l'usine dans le manuel d'exploitation. Le modèle n'est pas « nous allons le faire nous-mêmes ». Le modèle est « nous allons le posséder et quelqu'un de compétent le fera fonctionner », ce qui est exactement comment l'usine traite ses fours, ses compresseurs et son extinction d'incendie.
+
+La troisième est celle honnête, et c'est celle que mon ami demandait vraiment. Un cloud privé n'est souverain que s'il est testé. La carte sur la porte ne suffit pas. Une fois par trimestre, quelqu'un restaure une sauvegarde dans un cluster vide et vérifie que l'historique du four est là. Une fois par mois, quelqu'un lit la liste des certificats et voit lequel expire le suivant. Une fois par an, quelqu'un essaie d'atteindre l'historien depuis un ordinateur portable sur le parking et échoue. Sans ces trois rituels, la pièce du sous-sol est une croyance, et une croyance n'est pas une architecture.
+
+Ce qui découle de tout cela n'est pas que chaque octet doit rester chez soi. Certaines données peuvent partir, et certaines devraient partir : un bundle de diagnostic, un benchmark anonymisé, une mise à jour de modèle. La frontière est tracée par donnée, et non par idéologie, et le tracé est un document commercial avec une date. Ce document est le véritable produit du cloud privé. Les racks ne sont que l'endroit où il est conservé.
+
+## Le Hub
+
+Il y a une dernière raison pour laquelle le cloud appartient à l'intérieur des murs, et c'est la raison pour laquelle ce chapitre se trouve au début de la Partie II plutôt que dans une section sur l'infrastructure.
+
+L'agent a besoin de quatre choses dans la même pièce. Il a besoin de savoir ce que la machine a fait, ce qui est la télémétrie. Il a besoin de savoir ce que le client a demandé, ce qui est la commande. Il a besoin de savoir ce que la loi et le client exigent d'écrire, ce qui est la spécification et l'enregistrement. Et il a besoin de savoir ce qu'il a décidé la dernière fois, et pourquoi, et ce qui s'est passé, ce qui est la mémoire.
+
+Dans une usine qui a acheté quatre systèmes auprès de quatre fournisseurs, ces quatre choses vivent dans quatre endroits, et l'intégration entre elles est un projet qui prend dix-huit mois et produit un rapport auquel personne ne fait confiance. Dans un cloud privé, elles vivent dans une seule base de données, avec une seule horloge, et la jointure entre elles est une requête. Ce n'est pas une petite commodité. C'est la différence entre un système qui peut corréler une dérive de four avec un ratio de calcin et un système qui ne peut qu'imprimer les deux nombres sur la même page.
+
+La mémoire de l'agent, dans cette architecture, est une table. Elle a un horodatage, un sujet, une observation, une action, une raison et un résultat, et elle se trouve dans le même cluster que les commandes et la télémétrie, de sorte que la question « est-ce déjà arrivé, et qu'avons-nous fait » reçoit une réponse en millisecondes plutôt que lors d'une réunion. Cette table est la chose la plus précieuse de la pièce, plus précieuse que les racks, et c'est la raison pour laquelle la pièce a besoin d'une serrure qu'une femme de ménage ne peut pas ouvrir.
+
+Paolo verrouille la porte derrière nous et raccroche la clé au crochet. Dans l'escalier, il me dit que le cylindre a été recertifié l'année dernière, et que l'onduleur bippe parce que la batterie est à quatre-vingts pour cent, et qu'il le remplacera au printemps. Puis il dit quelque chose que je note : « C'est étrange. La pièce la plus importante de l'entreprise, et je n'y pense que deux fois par an. »
+
+La pièce est là où l'usine garde ce qu'elle sait. Mais la connaissance dans une pièce verrouillée n'est qu'un enregistrement. Pour la transformer en action, l'agent a besoin d'un moyen d'atteindre l'usine et de déplacer quelque chose, et cela nécessite un type d'objet différent : pas une base de données, et pas un modèle, mais un outil.
+
+C'est le prochain chapitre.

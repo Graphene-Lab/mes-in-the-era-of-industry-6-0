@@ -1,0 +1,7 @@
+flowchart TB
+    ERP["Odoo ERP - money"]
+    MES["MES-Tool - the moment"]
+    ERP -->|orders| MES
+    MES -->|consumptions progress quality cost| ERP
+    MES --> SHOP["Shop floor"]
+    SHOP --> MES

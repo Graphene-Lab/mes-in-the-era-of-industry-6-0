@@ -1,0 +1,8 @@
+flowchart TB
+    O["Customer order"] --> C["Configuration"]
+    C --> B["BOM variant"]
+    C --> I["Work instructions"]
+    C --> Q["Quality rules"]
+    B --> L["Mixed-model line"]
+    I --> L
+    Q --> L

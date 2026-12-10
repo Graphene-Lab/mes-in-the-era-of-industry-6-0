@@ -1,0 +1,23 @@
+# Working material used to write the book: not part of the published repository.
+prompt.txt
+mes.txt
+check-list.md
+.qwen/
+.mermaid-tmp/
+_work/
+
+# Build intermediates
+bin/
+obj/
+*.log
+
+# The two downloads per language are published as release assets. The print interiors
+# and the store covers are build by-products and stay local.
+publish/print/
+publish/store/
+
+# OS and editor noise
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini

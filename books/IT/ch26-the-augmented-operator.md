@@ -1,0 +1,105 @@
+# Capitolo 26 --- L'operatore aumentato
+
+Gli occhiali sono grandi come occhiali da sole e pesano meno di un telefono, e Samuele Rota se li mette alle sei e dieci di un lunedì con l'espressione di un uomo a cui è stato detto che lo aiuteranno e non ci crede.
+
+Ha ventitré anni e lavora alla Vetreria Bosco da tre settimane. Prima lavorava in un magazzino, e prima ancora era a scuola, e la cosa che sa delle fabbriche è ciò che chiunque sa: che la macchina fa il lavoro e le persone stanno intorno e ogni tanto premono qualcosa. La linea di imballaggio lo ha disabituato di questa idea in undici giorni. Ha quattro punti di cambio formato, un rotolo di film, un formatore di casse, un insieme di piastre divisorie che devono essere inserite nell'ordine giusto, e una carta laminata sul telaio che dice, in otto passaggi e un diagramma fotocopiato così tante volte che le frecce sono diventate macchie grigie, come passare dalla cassa da trenta centilitri a quella da ventiquattro.
+
+Il lunedì scorso ha fatto il cambio formato in cinquantacinque minuti, con Gatti in piedi dietro di lui che non diceva nulla, che è una forma di pressione perfezionata in trent'anni. Ci è riuscito al secondo tentativo. La linea ha perso undici minuti dei cinquantacinque a causa di una piastra divisoria nello slot sbagliato, e altri undici per una camminata in ufficio per trovare la carta del cambio formato, che non era sul telaio perché qualcuno l'aveva portata a laminare.
+
+Questo lunedì la carta non è ancora sul telaio, e non importa.
+
+Gli occhiali mettono il primo passo nell'aria accanto al rotolo di film: un'immagine del rotolo, la direzione del nastro, una freccia e quattro parole. Lui lo fa. Gli occhiali aspettano. Quando il rotolo è posizionato appare il passo successivo, e il passo dopo appare solo quando il sensore della macchina stessa concorda che il precedente è fatto, il che significa che l'istruzione non può correre avanti rispetto al lavoro. Alle piastre divisorie gli occhiali mostrano lo slot, non il numero di sequenza, perché le piastre sono identiche e i numeri sono stampati sul fondo dove nessuno può leggerli.
+
+Finisce in ventidue minuti, e la prima cassa uscita dalla linea è corretta, e lui sta lì con gli occhiali spinti sulla fronte e uno sguardo che ho visto sui volti di persone a cui è stato appena dato uno strumento migliore di quanto si aspettassero.
+
+Gatti scrive il numero sulla lavagna. Il miglior tempo dell'impianto per quel cambio formato, da parte di un operaio esperto, è quarantuno minuti. Un uomo con tre settimane nello stabilimento lo ha appena battuto di diciannove, e la ragione non è che è veloce. La ragione è che non ha dovuto ricordare nulla, e che non ha dovuto camminare da nessuna parte, e che non ha dovuto controllare il proprio lavoro contro una carta che non c'era.
+
+## L'istruzione che non può derivare
+
+La realtà aumentata è più vecchia del telefono in tasca e molto più vecchia della frase.
+
+Nel 1990, un ingegnere di nome Tom Caudell lavorava alla Boeing a Seattle sul problema dell'assemblaggio di fasci di cavi, che è il problema di una persona che guarda un fascio di duecento fili e un fascio di istruzioni e cerca di tenere le due cose in corrispondenza. Le istruzioni erano su carta, e la carta era spessa, e i fili erano davanti a lui. Caudell costruì un display montato sulla testa che metteva le istruzioni dove c'erano i fili, e aveva bisogno di un nome per ciò che aveva fatto, e il nome che scelse fu realtà aumentata. La frase è più giovane dello sbarco sulla luna e più vecchia del browser web, e descriveva una tecnologia che avrebbe impiegato altri vent'anni per diventare un prodotto.
+
+L'idea sottostante non era nuova nemmeno quella. I piloti volavano con display heads-up già dagli anni Cinquanta, proiettando un reticolo e un orizzonte nel parabrezza in modo che l'occhio non debba lasciare il cielo per leggere lo strumento. La lezione del display heads-up è la lezione di tutto il campo: il valore non è l'informazione, che era già sul pannello. Il valore è che l'informazione è dove l'attenzione si trova già.
+
+Il cambiamento alla Vetreria Bosco non sono gli occhiali. Gli occhiali sono una merce; il dispositivo che Microsoft annunciò nel gennaio 2015 e spedì agli sviluppatori un anno dopo è stato venduto a fabbriche, ospedali e cantieri da allora, con risultati contrastanti e una grande delusione. Il cambiamento è da dove vengono le parole nell'aria.
+
+La vecchia istruzione era un documento. Era scritto da un ingegnere, approvato da un responsabile qualità, stampato, laminato e appeso a una macchina. Era corretto il giorno in cui fu scritto e invecchiò da quel momento, perché il processo che descrive continua a cambiare: una piastra viene ridisegnata, una coppia di serraggio viene rivista, un cliente chiede un divisore diverso, un fornitore cambia lo spessore del film. Il documento non cambia con esso, perché cambiare un documento richiede una revisione, un'approvazione, una stampa, una laminazione e una camminata fino alla macchina, e nessuno ha tempo per farlo di martedì.
+
+Così l'impianto accumula un particolare tipo di debito, che è la differenza tra il processo così com'è e il processo così com'è scritto. A marzo, in questo stesso impianto, una valvola fu messa nella posizione sbagliata perché il tecnico era stato addestrato sulla revisione del 2016 di una procedura che era stata rivista nel 2019. L'istruzione sulla parete non era sbagliata. Era vecchia, e vecchio è un tipo di sbagliato più lento e più costoso.
+
+Gli occhiali alla Vetreria Bosco non mostrano un documento. Mostrano una rappresentazione dello stesso modello di processo che l'agente usa per programmare la linea, lo stesso che il gemello digitale esegue nel pomeriggio, lo stesso che il grafo percorre quando qualcuno chiede perché. C'è un solo processo, e l'istruzione è una vista di esso, e quando il processo cambia la vista cambia, perché non c'è nulla da ristampare. Questo è l'intero argomento tecnico per la realtà aumentata in una fabbrica, e non ha nulla a che fare con l'hardware.
+
+## Il magazzino e il bullone
+
+Altri due usi nello stesso impianto, e nessuno dei due è un cambio formato.
+
+Il primo è il magazzino degli stampi, alle nove e mezza, che è una stanza che sembra una biblioteca per libri molto pesanti. Ci sono centoquaranta set di stampi su quattro livelli di scaffali in acciaio, ogni set in una culla di legno, ogni culla etichettata sull'estremità con un codice in un carattere scelto per una stampante a matrice di punti nel 1994. Trovare un set richiedeva circa venti minuti, e i venti minuti non erano il problema; il problema era che un uomo che cercava il set 4471 trovava prima il 4477, e il 4477 è per un articolo diverso, e la differenza è di quattro decimi di millimetro nello stampo grezzo, e la differenza nel vetro finito è un bordo che non supera il calibro.
+
+Ora il prelevatore indossa gli occhiali e lo scaffale si illumina. Non il contenitore: lo scaffale, la culla, la posizione esatta, e una riga di testo con l'articolo, il numero del set e l'ultima data in cui è stato usato. Il prelievo richiede quattro minuti, e l'errore di prendere il 4477 per il 4471 non è più accaduto da febbraio, perché il 4477 non è illuminato.
+
+Il secondo è alle due e venti, sul forno di raffreddamento, dove Piero Rossi sta ritensionando i portaelettrodi durante una fermata programmata. Ha fatto questa operazione diverse centinaia di volte. Non ha bisogno degli occhiali, e li indossa comunque, perché il valore di coppia per questo portaelettrodo è stato cambiato nel 2023 da 45 newton-metri a 52 dopo un portaelettrodo incrinato, e perché la procedura ha undici passaggi e lui ha cinquantotto anni e non intende essere l'uomo che ha saltato il passaggio sette.
+
+La parte interessante non è la sovrapposizione. È che l'agente è sul canale vocale con lui, e sta ascoltando. Lui dice "fatto" e gli occhiali segnano il passaggio, e il registro registra l'ora e il valore, e quando dice "questo è duro" l'agente non risponde con una procedura. Scrive una riga: *passaggio 6, portaelettrodo 4, resistenza superiore agli ultimi quattro interventi*, e apre un ordine di lavoro per la prossima fermata, e non dice nient'altro, perché un sistema che parla mentre un uomo lavora con una chiave dinamometrica è un sistema che ha frainteso il suo lavoro.
+
+Questo è l'aspetto reale dei dati di processo in realtà aumentata quando è fatto bene: non un muro di numeri che fluttuano sopra la macchina, ma un solo numero, nel punto dove si trova la mano, nel momento in cui la mano è lì.
+
+## Il carico, non la persona
+
+Il quarto uso è quello che non mi aspettavo di trovare in una vetreria, ed è quello che conterà di più tra dieci anni.
+
+Amina Belkacem lavora alla stazione di imballaggio al turno pomeridiano. Ha ventisette anni, lavora nello stabilimento da due anni, ed è veloce: le sue casse all'ora sono tra le prime tre del turno. È anche dislessica, e la stazione di imballaggio funziona con codici. L'etichetta della cassa porta una stringa alfanumerica di otto caratteri che identifica l'articolo, il cliente e la configurazione del pallet, e lo schermo le chiede di confermare la stringa prima che la cassa venga chiusa. Ha imparato a farlo, come una persona impara a fare qualsiasi cosa che sia mal progettata per lei: memorizzando le sei stringhe che contano e controllando le altre due volte, il che le costa circa quattro secondi a cassa e una piccola, costante, non riconosciuta stanchezza.
+
+La nuova interfaccia non le dà testo più grande. Le dà meno cose. La stringa è scomparsa dallo schermo, sostituita da un'immagine del vetro, dal marchio del cliente e da due colori che significano le due configurazioni che girano sulla sua stazione. La conferma è un singolo tocco, e l'errore che previene è lo stesso errore che la stringa preveniva. Il suo ritmo aumenta di sei casse all'ora, e i quattro secondi tornano, e la cosa che nota non è la velocità. È che smette di controllare due volte.
+
+Questo è ciò che l'industria chiama interfaccia inclusiva o adattativa, e la frase fa sembrare una questione di dimensione del carattere. Non lo è. È una redistribuzione del carico: il sistema si occupa della parte del compito in cui la persona è peggiore, e la persona tiene la parte in cui è migliore, che nel caso di Amina sono mani, ritmo e la capacità di vedere che una cassa non è squadrata prima che lo faccia la macchina.
+
+La stessa idea, applicata all'intera persona piuttosto che a uno schermo, è ciò che la letteratura chiama gemello digitale umano, e la frase è abbastanza fuorviante da valere la pena di essere corretta. Non è una scansione di una persona, e non è un modello che prevede cosa farà un lavoratore. È un modello del carico che la persona sta portando: il carico cognitivo del compito, il carico fisico del turno, il calore, il rumore, il numero di decisioni all'ora, il numero di interruzioni. Alcuni di questi numeri vengono dal processo, come la temperatura globo-umido-bulbo in una tintoria. Alcuni vengono dall'interfaccia stessa, come il numero di conferme che una stazione richiede in un'ora. Messi insieme, dicono qualcosa che uno stabilimento non è mai stato in grado di dire: che questa stazione va bene per otto ore e quella no, e la differenza non è il peso della scatola.
+
+ISO 9241-210, lo standard per la progettazione incentrata sull'uomo dei sistemi interattivi, è stato scritto per il software e dice, nel linguaggio semplice che gli standard usano quando sono buoni, che un sistema dovrebbe essere progettato attorno alle persone che lo usano e valutato da loro. Una fabbrica ha fatto l'opposto per un secolo, progettando la persona attorno alla macchina, e chiamando il risultato un lavoro.
+
+Lo stesso modello di carico è ciò che rende l'addestramento in realtà estesa degno del suo costo, ed è utile essere precisi su cosa sia quell'addestramento. Non è per insegnare una procedura che può essere insegnata sulla macchina. È per gli eventi che non possono essere provati sulla macchina, perché provarli significa rompere qualcosa: un'interruzione di corrente di un forno a temperatura, una linea di acqua di raffreddamento che scoppia accanto a un armadio di controllo, un gob che inceppa la forbice con la linea in funzione. Una volta all'anno lo stabilimento fa l'esercizio di evacuazione antincendio, e non ha mai fatto l'esercizio del forno, perché l'ultima volta che qualcuno ha simulato un'interruzione del forno sull'impianto reale è costato undici ore e una ricostruzione dell'estremità di lavoro.
+
+Nel visore, l'esercizio avviene quattro volte in un pomeriggio e nessuno si fa male e nulla si rompe. Il valore non è che gli uomini imparino la sequenza, che sono quattro passaggi e scritti su una carta. Il valore è che imparino come si sente: gli allarmi che arrivano in un ordine, la voce alla radio che chiede una decisione, i trenta secondi in cui non sta accadendo nulla e tutti aspettano che qualcuno dica qualcosa. Un esercizio nel visore non è un esercizio, e nessuno dovrebbe fingere il contrario. È la prova prima dell'esercizio, e lo stabilimento ha scoperto che la prova è dove l'esitazione scompare.
+
+## L'aritmetica di un cambio formato
+
+I numeri qui sono piccoli, ed è utile metterli sul tavolo prima che qualcuno in una riunione li renda grandi.
+
+Diciannove minuti di una linea di imballaggio a 2.000 bicchieri all'ora sono circa 630 bicchieri, e al contributo che un bicchiere porta, sono 266 euro. Lo stabilimento fa quel cambio formato sei volte a settimana, quindi l'anno sono 83.000 euro se ogni cambio formato è fatto da un uomo nuovo con gli occhiali, cosa che non sarà, perché la maggior parte dei cambi formato sono fatti da persone che li hanno fatti quattrocento volte. Il numero onesto è più vicino a 20.000 euro, e 20.000 euro non pagano un progetto.
+
+Il secondo numero è l'errore. La piastra divisoria nello slot sbagliato di lunedì scorso è costata undici minuti di tempo di linea e una cassa da ventiquattro che ha dovuto essere aperta, svuotata e ripackata, e la cassa è stata trovata al pallettizzatore, che è il posto più economico in cui trovarla. Lo stesso errore trovato dal cliente sarebbe costato una nota di accredito e una telefonata, e lo stabilimento ha avuto quella telefonata due volte in cinque anni. Due eventi in cinque anni non sono un business case. È una ragione per essere attenti, ed essere attenti è ciò per cui serviva la carta laminata.
+
+Il terzo numero è quello che decide, e non è nei conti dello stabilimento perché è pagato in una valuta che i conti non hanno. Un nuovo operatore alla Vetreria Bosco raggiunge la competenza sulla linea di imballaggio in circa quattro mesi, e per tre di quei mesi è affiancato a un operaio esperto che non sta facendo il proprio lavoro. Sei assunzioni all'anno, tre mesi ciascuna, sono diciotto mesi dell'attenzione di una persona qualificata, e l'attenzione è la cosa più scarsa nell'edificio. Con gli occhiali, la stima dello stabilimento stesso, dopo due trimestri, è che la rampa sia di otto settimane. La differenza non sono 266 euro a cambio formato. Sono quattro mesi dell'anno di un mentore, restituiti alla linea.
+
+C'è un quarto numero, e l'ho lasciato per ultimo perché è quello che fa sembrare gli altri tre per ciò che sono. Lo stabilimento ha 140 set di stampi e un magazzino con cattiva luce ed etichette del 1994, e i venti minuti spesi a trovare un set non sono mai stati il costo. Il costo era il set che è stato trovato invece, e i quattro decimi di millimetro, e il bordo che ha fallito il calibro tre giorni dopo in un magazzino a Bologna, e la conversazione con un cliente che non vuole sentire parlare di un numero di stampo. Quel costo non appare in nessun mese. Appare in un anno, nella scheda di valutazione di un cliente, e nel prezzo che lo stabilimento può chiedere.
+
+## L'obiezione
+
+L'obiezione viene da Gatti, e non riguarda la tecnologia.
+
+"Smettano di guardare la macchina."
+
+Ha ragione, e le prove non sono contestate. Una persona che indossa un display che trasporta l'istruzione ha meno attenzione per tutto ciò che l'istruzione non menziona: il suono di un cuscinetto, il colore di una fiamma, l'odore di uno stampo caldo, la vibrazione sotto una mano. Il miglior ispettore dello stabilimento, l'uomo con la barra di ottone, è l'esempio più puro dell'opposto: tutta la sua abilità è attenzione a ciò che non è su nessuno schermo. Mettigli gli occhiali e potresti perdere la cosa che più volevi tenere.
+
+C'è una seconda obiezione, più pratica, dall'officina di manutenzione: l'hardware non sopravvive. Una fabbrica di vetro è calda, polverosa e piena di vetro nell'aria. Le lenti si graffiano, le batterie durano quattro ore contro un turno di otto ore, le montature non stanno sotto una visiera di protezione, e un dispositivo che costa mille euro e vive in uno spogliatoio verrà fatto cadere. La prima versione provata alla Vetreria Bosco mostrava quattordici campi di dati di processo ed è stata rimossa dopo una settimana, e l'ingegnere che l'ha costruita ha scritto nei suoi appunti che gli operatori l'avevano rifiutata. Non l'avevano rifiutata. Avevano rifiutato quattordici campi.
+
+La risposta a entrambe le obiezioni è la stessa, ed è una regola di progettazione piuttosto che una rassicurazione: la sovrapposizione deve sottrarre. Un'istruzione che mostra a un uomo cosa fare dopo ha rimosso qualcosa dalla sua testa, e la rimozione è il punto. Una sovrapposizione che gli mostra la pressione, la temperatura, l'OEE della stazione e il programma ha aggiunto qualcosa alla sua testa, e l'addizione è ciò che una fabbrica già fa fin troppo bene.
+
+Quindi la regola alla Vetreria Bosco è una linea, nell'aria, nel punto dove si trova la mano. La seconda regola è che gli occhiali vengono tolti per i lavori che richiedono orecchie. L'ispettore con la barra di ottone non li indossa, e lo stabilimento lo ha scritto, che è l'unico modo in cui una regola sopravvive a un cambio di capo turno.
+
+E la terza risposta riguarda ciò che lo stabilimento fa con il tempo che recupera. Il cambio formato di Samuele è diciannove minuti più veloce del miglior operaio dello stabilimento. I diciannove minuti non sono un risparmio su un foglio di calcolo; sono diciannove minuti in cui la linea sta producendo bicchieri. La ragione per volerli non sono gli occhiali. È che Gatti, che ha passato quei diciannove minuti in piedi dietro a un nuovo uomo senza dire nulla, può passarli in piedi dietro a un uomo diverso su un problema diverso, che è l'unica cosa per cui un capo turno è realmente utile.
+
+## L'ultimo metro
+
+C'è una distanza in ogni fabbrica che nessun diagramma di architettura ha mai mostrato, ed è l'ultimo metro: lo spazio tra una decisione che è stata presa e una mano che deve eseguirla.
+
+Tutto ciò che è stato in questo libro finora è stato sul chiudere la distanza tra l'evento e la decisione. Il cloud ha messo i dati dove il modello poteva raggiungerli. Lo strumento ha insegnato all'agente la lingua dello stabilimento. Il ciclo gli ha permesso di decidere alla frequenza di cui lo stabilimento ha bisogno. La voce gli ha permesso di parlare a un uomo con i guanti. Il gemello digitale gli ha permesso di provare, e il grafo gli ha permesso di spiegare. Tutto questo finisce all'ultimo metro, e l'ultimo metro è una persona in piedi davanti a una macchina con un attrezzo in mano, e nulla di ciò che accade in un data center ha alcun effetto finché quella persona non fa la cosa giusta nell'ordine giusto.
+
+Per un secolo la fabbrica ha chiuso quella distanza con carta, formazione e la memoria della persona che l'aveva già fatto. Tutti e tre sono buoni, e tutti e tre hanno lo stesso fallimento: sono copie, e le copie derivano. La carta sul telaio è una copia della procedura, la formazione è una copia della procedura, e la memoria è una copia della procedura filtrata attraverso undici anni di abitudine. Quando il processo cambia, le copie non cambiano, e lo stabilimento paga la differenza in una valvola messa nella posizione sbagliata o una piastra divisoria nello slot sbagliato.
+
+La realtà aumentata non è una copia migliore. È la rimozione della copia, che è una cosa diversa e migliore. L'istruzione non è un documento sul processo. È il processo, mostrato a una persona, nel luogo in cui il processo sta accadendo.
+
+Niente di tutto ciò aiuta se il processo che l'agente sta mostrando è sbagliato. Un sistema che può mettere un'istruzione nell'aria davanti agli occhi di un uomo è un sistema che può mettere l'istruzione sbagliata lì, a velocità, con una sicurezza che l'uomo è stato addestrato a fidarsi. Ogni guadagno in questo capitolo dipende dall'agente che ha ragione, e l'agente non avrà sempre ragione, e lo stabilimento che ha appena insegnato a un nuovo operatore a smettere di controllare due volte si è reso, in un modo piccolo e specifico, più dipendente da ciò.
+
+Cosa succede quando l'agente ha torto è il prossimo capitolo, e inizia con un numero su uno schermo che era corretto sulla misurazione e sbagliato sul vetro.

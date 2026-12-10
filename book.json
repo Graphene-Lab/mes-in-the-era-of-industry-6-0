@@ -1,0 +1,57 @@
+{
+  "slug": "mes-industry-6",
+  "clean_cover": "assets/book-cover.png",
+  "cover_size": { "width": 1024, "height": 1536 },
+  "publisher": "Graphene Lab",
+  "year": "2026",
+  "languages": {
+    "EN": {
+      "title": "MES in the Era of Industry 6.0",
+      "subtitle": "The Entire Production Process Managed by AI",
+      "author": "Andrea Bruno",
+      "color": "#FFFFFF",
+      "genre": "Business / Manufacturing / Artificial Intelligence",
+      "isbn": ""
+    },
+    "IT": {
+      "title": "MES nell'era dell'Industria 6.0",
+      "subtitle": "L'intero processo produttivo gestito dall'AI",
+      "author": "Andrea Bruno",
+      "color": "#FFFFFF",
+      "genre": "Business / Produzione / Intelligenza Artificiale",
+      "isbn": ""
+    },
+    "FR": {
+      "title": "Le MES à l'ère de l'Industrie 6.0",
+      "subtitle": "L'ensemble du processus de production géré par l'IA",
+      "author": "Andrea Bruno",
+      "color": "#FFFFFF",
+      "genre": "Affaires / Production / Intelligence artificielle",
+      "isbn": ""
+    },
+    "ES": {
+      "title": "MES en la era de la Industria 6.0",
+      "subtitle": "Todo el proceso productivo gestionado por la IA",
+      "author": "Andrea Bruno",
+      "color": "#FFFFFF",
+      "genre": "Negocios / Producción / Inteligencia artificial",
+      "isbn": ""
+    },
+    "DE": {
+      "title": "MES im Zeitalter der Industrie 6.0",
+      "subtitle": "Der gesamte Produktionsprozess von KI gesteuert",
+      "author": "Andrea Bruno",
+      "color": "#FFFFFF",
+      "genre": "Business / Produktion / Künstliche Intelligenz",
+      "isbn": ""
+    },
+    "RU": {
+      "title": "MES в эпоху Индустрии 6.0",
+      "subtitle": "Весь производственный процесс под управлением ИИ",
+      "author": "Андреа Бруно",
+      "color": "#FFFFFF",
+      "genre": "Бизнес / Производство / Искусственный интеллект",
+      "isbn": ""
+    }
+  }
+}

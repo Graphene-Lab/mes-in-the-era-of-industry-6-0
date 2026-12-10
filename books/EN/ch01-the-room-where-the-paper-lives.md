@@ -1,0 +1,79 @@
+# Chapter 1 --- The Room Where the Paper Lives
+
+At 6:40 in the morning the glassworks smells of hot sand and cold coffee. The furnaces have been running since Sunday, and they will run until the next rebuild, years from now, so the air inside the plant has a mineral thickness that settles on the tongue. The night shift is leaving. Their boots make a particular sound on the concrete, a tired sound, slower than the morning shift's. Somewhere at the far end of the hall a forklift beeps once, for no one, and stops.
+
+Chiara Ferrero arrives through the personnel door with her coat still on. She has been plant manager at Vetreria Bosco for six years, and she has a route: badge, coffee, the glass-walled office beside line two, the screen. She does not sit down. She stands in front of the screen with the cup in her hand and reads it the way other people read a newspaper, in a fixed order, top left to bottom right, looking for the thing that changed.
+
+The screen is an old friend and an old disappointment. It shows the overall equipment effectiveness of the last twenty-four hours: 71.4 percent. It shows three orders late, in red, with the days of delay beside them. It shows the furnace, a vertical bar with five zones, and zone four is amber. It shows the cullet ratio, the pull rate, the number of glasses formed since midnight, the number rejected, the reason codes for the rejects, the energy consumed per ton, the compressed-air pressure, and a small graph of the last eight hours that rises and then, around three in the morning, begins to lean.
+
+On the desk beside the screen there is a note in the night supervisor's handwriting. *Zone 4 drifting again. Called maintenance, no answer. Left a message with Rossi.* The note is on a yellow pad, the kind with a line at the top for the date. The date is correct. The time is not written, because the night supervisor did not think it mattered.
+
+The screen knows that zone four is amber. The note knows that a man called maintenance and got no answer. Neither knows about the other, and the woman with the coffee is the only place in the building where the two pieces of knowledge meet. She reads the note, looks at the screen, and does the arithmetic in her head: if the drift is the same as the one in March, it will close itself by nine; if it is the one from November, it will not, and the shift will spend the morning making glasses that will be sold as seconds. She has been doing this arithmetic for six years. She is very good at it. She should not have to be.
+
+At 6:52 the telephone on the desk rings. It is a customer, a hotel supplier in Verona, asking about order SO-8841: twenty-four thousand tumblers, promised for Friday. Chiara is not at her desk; she is on the floor, looking at zone four through the inspection window with her hands behind her back. The receptionist takes the call. She listens, says yes, says she will check, and writes the message on a second yellow sheet. *SO-8841 --- customer asks if Friday confirmed. Please call.* She leaves it on Chiara's desk, next to the first note, and goes back to the switchboard.
+
+The MES has the order. It knows the quantity, the delivery date, the bill of materials, the routing, the machine, the shift pattern, the standard cycle time, and the fact that the order is currently 0.4 days behind. It does not know that the customer called. It cannot know, because nobody has given it a telephone, and even if someone had, nobody has given it the authority to answer. It is a very expensive system for knowing things, and it has been placed, by design, on the wrong side of the glass.
+
+## The Room
+
+The office beside line two is a glass box about four meters by three. It was built in 1998, when the plant was refurbished, and it has the proportions of a place where a supervisor is supposed to be able to see the line and be seen by it. There are two desks, a filing cabinet, a printer, a fan, and a wall of binders. The binders are labeled by year and by customer: *2019 --- HoReCa*, *2020 --- HoReCa*, *2021 --- retail*, and so on, a sedimentary record of everything the plant has promised and everything it has shipped.
+
+The MES terminal sits on the left desk, under a monitor that has been replaced twice and a keyboard that has not. The terminal is a thin client connected to a server in a closet at the end of the corridor. The closet has a laminated card on the door with two names and two telephone numbers, because in the event of a fire or a flood or a ransomware attack, the company wants the first person who arrives to know whom to call. The card is the most honest document in the building. It says, in eight words, that the entire memory of the factory depends on two people who may be on holiday.
+
+On the right desk there is a shift book. It is a hardcover notebook, A4, with a green cover and a column for the time, a column for the machine, a column for the event, and a column for the action. The shift book is older than the MES. It is also, in a way that the MES is not, complete. When a tool breaks at 2:15 in the morning, the operator writes *2:15, press 4, tool change, new tool from cabinet B, first three parts scrapped*. When the MES records the same event it records a stop code, a duration, and a quantity. It does not record that the tool came from cabinet B, or that the operator chose to scrap the first three parts because the last time she did not, the customer found a burr. That knowledge lives in the green notebook, and in the operator's head, and nowhere else.
+
+I have seen this in every plant I have visited. The MES is the official memory, and the shift book is the true one. The official memory is auditable, consistent, and shallow. The true memory is messy, redundant, and deep. The two coexist because neither is sufficient, and the cost of the coexistence is paid by the person who has to reconcile them at 6:40 in the morning.
+
+## What the MES Is
+
+The definition is almost embarrassingly modest. A manufacturing execution system is software that tracks and documents the transformation of raw materials into finished goods. *Tracks*: it knows where the material is, what operation it is on, how long it has been there. *Documents*: it produces the record of what was made, with what parameters, by whom, on which machine, at what time. The record has a name in the industry: the as-built record. It is what you show an auditor, a customer, a regulator, or a court.
+
+The standard that organizes this work is ISA-95, published in 2000 and later adopted internationally as IEC 62264. It places the factory in five levels. At the bottom, level zero, is the process itself: the molten glass, the chemical reaction, the cut. At level one are the sensors and actuators that touch it. At level two are the control systems that keep it inside its operating window: the PLCs, the SCADA, the loops. At level four is the enterprise resource planning system, which owns the money, the orders, the customers and the suppliers. And at level three, between the control systems and the ERP, sits the manufacturing operations layer, which is where the MES lives.
+
+![Diagram](../../assets/diagrams/d01-isa95-pyramid.svg)
+
+The pyramid is a beautiful diagram and a revealing one. It shows information flowing upward and commands flowing downward, and it leaves the middle layer with a job that is described, in the standard, as *manufacturing operations management*. The word *management* is doing a great deal of work in that phrase. In practice, the MES manages the record of operations. It does not manage the operations. The operations are managed by people, in meetings, with a yellow pad, and the MES is consulted when someone needs to know what happened.
+
+In the 1990s, when the acronym was coined by the analysts at Advanced Manufacturing Research in Boston, the MES was sold as the missing link between the shop floor and the boardroom. MESA International, the industry association, published a list of eleven functions that a proper MES should perform: resource allocation and status, operations scheduling, dispatching of production units, document control, data collection, labor management, quality management, process management, maintenance management, product tracking and genealogy, and performance analysis. Read the list carefully. Ten of the eleven are about knowing, recording, or coordinating. One, dispatching, is about telling someone to do something. And even dispatching, in most implementations, means printing a work order and putting it in a tray.
+
+The list is not a failure. It is a portrait of what was technically possible in 1995, when a factory's software could see the plant but could not reason about it, when a rule was a line of code written by a consultant, and when the idea of a system that could decide would have been filed under science fiction. The MESA eleven became the specification for a generation of products, and the generation did what it was asked. It built the memory. It left the judgment outside.
+
+## The Paperless Factory
+
+There is a story the software industry tells about itself, and it goes like this. Before the MES, the factory ran on paper: job cards, route sheets, inspection sheets, shift reports, delivery notes, all of it in triplicate, all of it lost. Then came the MES, and the paper disappeared. The factory became paperless, the data became digital, and the world became clean.
+
+I have never seen a paperless factory. I have seen factories with less paper than before, and I have seen factories with more. The MES did not remove the paper; it multiplied it, because every digital record has to be printed to be signed, and every signature has to be filed, and every filing has to be reconciled with the digital record. In the room beside line two there are two printers, and one of them exists only to print the documents that the MES has already stored, because the customer wants a signed copy, and the auditor wants a signed copy, and the bank wants a signed copy, and none of them accepts a screen.
+
+The paperless factory was a promise about the medium, and the medium was never the problem. The problem was the time between the event and the record, and between the record and the decision. The MES closed the first gap, mostly. It did nothing about the second. A batch record that is generated automatically at the end of the batch is a wonderful thing; it is still a record of a decision that was made hours earlier, by a person, without the system's help.
+
+This is why the room beside line two exists. It is not a room for paper. It is a room for the reconciliation of two memories, and for the decisions that neither memory is allowed to make.
+
+## My First Installation
+
+I installed my first MES in a plant that made hydraulic fittings, in a town outside Turin, in the late 1990s. The project took fourteen months. We mapped four hundred operations, wrote eleven thousand lines of configuration, connected nine machines through a gateway that cost more than a car, and trained sixty people. On the day we went live, the plant manager stood in front of the terminal, watched the first work order appear on the screen, and said: "So now it tells me what to do."
+
+It did not tell him what to do. It told him what the order was, what the routing was, what the standard time was, and what the machine had actually done. The decision --- which order to run first when the customer called, which machine to move when a tool broke, whether to scrap the first three parts or rework them --- was still his, and the system's contribution was to give him a better-informed version of the same decision he had been making for twenty years. He was not disappointed. He was relieved. He had been afraid the software would take his job. It took his filing cabinet instead.
+
+I have thought about that sentence for a long time. *So now it tells me what to do.* It is the sentence the industry has been trying to make true for three decades, and it has failed, not because the software was bad, but because the sentence was aimed at the wrong target. The plant manager did not need a system that told him what to do. He needed a system that could do what he would have done, when he was not there, and tell him afterward why. That is a different specification, and it requires a different kind of software: not a system of record, but a system of judgment.
+
+## The Objection
+
+The objection is fair, and I want to state it in its strongest form. The MES was never meant to decide. It was meant to make the factory accountable. A factory is a place where things are made under constraints: safety, quality, cost, law. Accountability requires a record, and a record requires a system that does not improvise. A system that decides is, by definition, a system that improvises, and an improvising system is the last thing you want in a plant that makes insulin or aircraft parts. The division of labor was deliberate: the software remembers, the human decides. It is not a bug. It is the architecture of trust.
+
+The objection is right about the danger and wrong about the alternative. The choice is not between a system that decides and a system that does not. The choice is between a system whose decisions are visible, logged, bounded and reviewable, and a system whose decisions are invisible because they are distributed among habits, meetings, yellow pads and the memory of the person who arrives first. The plant manager at 6:40 is deciding with incomplete information, under time pressure, and without a record of why. She is not less fallible than software. She is more accountable, which is a different thing, and the accountability is precisely what we can give to a well-designed agent: a log, a reason, an envelope, and a name.
+
+The MES gave the factory a memory. What it did not give the factory was a way to act on the memory at the speed the memory arrives. That is the gap this book is about, and it is not a gap in software engineering. It is a gap in authority.
+
+## The Yellow Pad
+
+At 7:05, Chiara comes back into the office. She reads the second note, picks up the telephone, and calls the customer in Verona. She says that Friday is confirmed, because she has looked at the schedule and she believes it, and because the alternative is to say something she cannot prove. She hangs up, writes *confirmed* on the yellow sheet, and puts it in the binder for the week. The binder is where the promise goes to become a record.
+
+The MES still does not know about the call. It knows that SO-8841 is 0.4 days behind and that the customer has not complained. It will learn about the complaint, if there is one, through the ERP, three days later, as a credit note.
+
+Zone four closes itself at 9:20, as it did in March, and Chiara's arithmetic is right. The shift makes 15,800 glasses, of which 240 are seconds. The number is normal. The morning meeting lasts thirty-five minutes. Nobody mentions the note, because the note has been resolved, and the resolution has left no trace in the system that will be consulted the next time zone four drifts.
+
+This is the ordinary condition of the factory, and it is not a scandal. It is a way of working that has produced everything we have, from the glass in the window to the chip in the telephone. But it has a cost, and the cost is not visible in the accounts, because it is paid in the time between knowing and acting. The factory knew at 3:12 that zone four was drifting. It acted at 6:40, when a woman with a cup of coffee read a note. The three and a half hours in between are the most expensive material in the plant, and nobody has ever put them on a balance sheet.
+
+The room where the paper lives did not appear by accident. It has a history, and the history begins not with software but with a potter in Staffordshire who wanted to know what a handle cost.
+
+That is where we go next.
