@@ -1,4 +1,4 @@
-# Kapitel 6 --- Execute or Decide
+# Kapitel 6 --- Ausführen oder entscheiden
 
 Ein Werk, das Kunststoffkappen für Flaschen herstellt, ist ein warmer, lauter Ort um 2:40 Uhr morgens, bei gedimmtem Licht. Die Pressen laufen in einer Reihe, jede schließt sich mit einem dumpfen Schlag auf ihre Form, den man im Boden spürt, bevor man ihn hört, und die Luft riecht nach heißem Polypropylen und der leichten Süße des Granulats in den Trichtern. Eine Kappe braucht etwa vier Sekunden, um geboren zu werden. Achtundvierzig auf einmal, in einer Form von der Größe eines Koffers, und sie fallen mit einem Geräusch wie Hagel in eine Kiste.
 

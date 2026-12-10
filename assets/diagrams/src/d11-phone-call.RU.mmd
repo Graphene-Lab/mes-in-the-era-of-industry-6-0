@@ -1,8 +1,8 @@
 flowchart TB
-    C["Customer calls"] --> S["SIP bridge"]
-    S --> V["Speech to text"]
-    V --> A["Agent"]
-    A --> T["Text to speech"]
+    C["Клиент звонит"] --> S["SIP мост"]
+    S --> V["Речь в текст"]
+    V --> A["Агент"]
+    A --> T["Текст в речь"]
     T --> C
-    A --> E["ERP order"]
-    A --> P["PDF confirmation"]
+    A --> E["ERP заказ"]
+    A --> P["PDF подтверждение"]

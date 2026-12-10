@@ -1,7 +1,7 @@
 flowchart TB
-    OT["Machines and PLCs"] --> EDGE["Edge gateway"]
-    EDGE --> CLOUD["Private cloud"]
+    OT["Machines et automates programmables"] --> EDGE["Passerelle Edge"]
+    EDGE --> CLOUD["Cloud privé"]
     CLOUD --> AGENT["Agent"]
     AGENT --> ERP["ERP"]
-    AGENT --> PEOPLE["People and phones"]
+    AGENT --> PEOPLE["Personnes et téléphones"]
     CLOUD --> BI["Power BI"]

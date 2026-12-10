@@ -1,8 +1,8 @@
 flowchart TB
-    O["Customer order"] --> C["Configuration"]
-    C --> B["BOM variant"]
-    C --> I["Work instructions"]
-    C --> Q["Quality rules"]
-    B --> L["Mixed-model line"]
+    O["Заказ клиента"] --> C["Конфигурация"]
+    C --> B["Вариант спецификации"]
+    C --> I["Рабочие инструкции"]
+    C --> Q["Правила качества"]
+    B --> L["Смешанная сборочная линия"]
     I --> L
     Q --> L

@@ -1,7 +1,7 @@
 flowchart TB
-    P["In process"] --> H["Hold"]
-    H --> Q["Quarantine"]
-    Q --> R["Review"]
-    R -->|release| F["Finished"]
-    R -->|reject| X["Destroyed"]
+    P["In processo"] --> H["In attesa"]
+    H --> Q["In quarantena"]
+    Q --> R["In revisione"]
+    R -->|rilascio| F["Completato"]
+    R -->|rifiuto| X["Distrutto"]
     P --> F

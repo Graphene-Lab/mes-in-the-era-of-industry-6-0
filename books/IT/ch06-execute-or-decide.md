@@ -1,4 +1,4 @@
-# Capitolo 6 --- Execute or Decide
+# Capitolo 6 --- Eseguire o decidere
 
 Un impianto che produce tappi di plastica per bottiglie è un luogo caldo e rumoroso alle 2:40 del mattino, con le luci abbassate. Le presse funzionano in fila, ciascuna che si chiude sul proprio stampo con un tonfo che senti nel pavimento prima di sentirlo, e l'aria sa di polipropilene caldo e della dolcezza leggera del granulato nelle tramogge. Un tappo impiega circa quattro secondi per nascere. Quarantotto nascono contemporaneamente, in uno stampo grande quanto una valigia, e cadono in una scatola con un suono simile alla grandine.
 

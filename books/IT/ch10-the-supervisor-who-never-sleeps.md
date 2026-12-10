@@ -1,4 +1,4 @@
-# Capitolo 10 --- The Supervisor Who Never Sleeps
+# Capitolo 10 --- Il supervisore che non dorme mai
 
 Alle tre del mattino, Vetreria Bosco è un edificio con tre persone al suo interno e un fuoco che non si è spento dal 2019.
 

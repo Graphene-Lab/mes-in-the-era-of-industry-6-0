@@ -1,96 +1,96 @@
-# Глава 16 --- One Machine, Three Months, Nine Million
+# Глава 16 --- Одна машина, три месяца, девять миллионов
 
-There is a hole in the assembly hall at Bertolini Impianti. It is 6:55 on a Monday in the eighth week, and the hole is where the cast frame should be.
+В сборочном цехе Bertolini Impianti есть отверстие. Понедельник, восьмая неделя, 6:55 утра, и отверстие там, где должна быть литая рама.
 
-The hole is bay three, and it is not a hole in the floor. It is a hole in the shape of a machine: a rectangle of chalk on the concrete eleven meters by three, two steel trestles at the ends, a set of anchor bolts in paper sleeves, and above it, parked and waiting, a gantry crane with its hook at chest height. Around the hole the hall is full. Bay one has a wrapper half built, its stainless panels leaning against a trestle in the order they will be fitted. Bay two has a machine in the middle of its electrical phase, a man on a ladder with a cable tray, and the smell of cutting oil coming off the machining area at the end of the building. Bay four has a machine that is nearly done, wrapped in stretch film from the waist down like something being prepared for a journey.
+Это отверстие — третий пролет, и это не отверстие в полу. Это отверстие в форме станка: прямоугольник из мела на бетоне одиннадцать метров на три, две стальные козлы по краям, комплект анкерных болтов в бумажных рукавах, и над ним, припаркованный и ожидающий, мостовой кран с крюком на уровне груди. Вокруг отверстия цех полон. В первом проле стоит наполовину собранная упаковочная машина, ее нержавеющие панели опираются на козлы в том порядке, в котором они будут установлены. Во втором проле станок находится на этапе электромонтажа, человек на лестнице с кабельроуком, и запах режущего масла доносится с механической зоны в конце здания. В четвертом проле станок почти готов, обмотан стрейч-пленкой от пояса и ниже, как нечто, готовящееся к путешествию.
 
-Sofia Bertolini walks the hall at this hour because the hall tells her the truth in a way that the project report does not. She is thirty-four and she has been managing these projects for six years, and she has learned that the report is a summary of intentions while the floor is a summary of facts. Bay three is a fact. The frame that goes there is a casting, five tons of cast iron, ordered in February from a foundry in Modena, promised for the end of the seventh week, and it is not there.
+София Бер�олини ходит по цеху в это время, потому что цех говорит ей правду так, как не говорит проектный отчет. Ей тридцать четыре года, она управляет этими проектами шесть лет, и она узнала, что отчет — это резюме намерений, а пол — резюме фактов. Третий пролет — это факт. Рама, которая должна там быть, — это литье, пять тонн чугуна, заказанное в феврале на литейном заводе в Модене, обещанное к концу седьмой недели, и его нет.
 
-A packaging machine like the one in bay three is not a product in the sense that a tumbler is a product. It is a project with a serial number. It is nine million four hundred thousand euros, it takes ninety days from the release of the drawings to the factory acceptance test, and it is being built for a food company in Bavaria that intends to put it into a plant that is currently a field with a slab on it. The machine will fill, seal, and carton eight thousand trays an hour. It will be the only one of its kind, because the customer's tray is not like other trays, and the customer's line is not like other lines, and the whole reason Bertolini exists is that somebody has to build the thing that does not exist yet.
+Упаковочная машина, как та, что в третьем проле, не продукт в том смысле, в котором стакан — продукт. Это проект с серийным номером. Это девять миллионов четыреста тысяч евро, это девяносто дней от выпуска чертежей до заводских приемочных испытаний, и она строится для пищевой компании в Баварии, которая намерена установить ее на заводе, который сейчас представляет собой поле с плитой. Машина будет наполнять, запечатывать и упаковывать в коробки восемь тысяч лотков в час. Она будет единственной в своем роде, потому что лоток заказчика не похож на другие лотки, а линия заказчика не похожа на другие линии, и вся причина существования Bertolini в том, что кто-то должен построить то, чего еще не существует.
 
-At 6:55 the machine is on schedule. Bertolini knows this because she checked at 6:40, and the schedule said so, and the schedule has been right for eight weeks, which in this business is a kind of miracle. At 9:20 the telephone rings and the miracle ends.
+В 6:55 машина в графике. Бер�олини знает это, потому что проверила в 6:40, и график так говорил, и график был верен восемь недель, что в этом бизнесе — своего рода чудо. В 9:20 звонит телефон, и чудо заканчивается.
 
-## One Order, One BOM
+## Один заказ, одна спецификация
 
-The form of production is called engineer-to-order, and the name is accurate in a way that most names in manufacturing are not. The customer does not order a machine from a catalog. The customer orders a machine that has to be designed, and the design is part of the order, and the order is one unit.
+Форма производства называется инжиниринг-под заказ, и название точно так, как не точны большинство названий в производстве. Заказчик не заказывает станок из каталога. Заказчик заказывает станок, который нужно спроектировать, и проектирование является частью заказа, а заказ — одна единица.
 
-Everything about the plant follows from that. There is no such thing as a standard bill of materials, because there is no standard machine. There is a bill of materials for order 214, and it has 4,300 lines, and 900 of them are unique to this machine, and some of them were created last month. The routing is unique too: the sequence of operations that turns steel and bought components into machine 214 exists once, for this order, and will never be used again in that exact form.
+Все в заводе вытекает из этого. Не существует такой вещи, как стандартная спецификация материалов, потому что не существует стандартного станка. Есть спецификация материалов для заказа 214, и в ней 4300 строк, и 900 из них уникальны для этого станка, и некоторые из них были созданы в прошлом месяце. Маршрут тоже уникален: последовательность операций, которая превращает сталь и купленные компоненты в станок 214, существует один раз, для этого заказа, и никогда больше не будет использована в точности в таком виде.
 
-This changes what the software has to do. In a glassworks, the MES protects a rhythm; in a plant like Bertolini, there is no rhythm to protect, because there is no repetition. What there is, instead, is a chain of dependencies, and the job of the system is to know which link is load-bearing. The frame is a link. The gearbox is a link. The customer's approval of the electrical drawings is a link. The crane that lifts the frame into the bay is a link, and it is booked for a specific day, and if the frame is not there the crane is not there either, because it goes to another job.
+Это меняет то, что должно делать программное обеспечение. На стеклозаводе MES защищает ритм; на заводе вроде Bertolini нет ритма, который нужно защищать, потому что нет повторений. Что есть вместо этого, так это цепочка зависимостей, и работа системы — знать, какое звено является несущим. Рама — это звено. Редуктор — это звено. Согласование заказчиком электрических чертежей — это звено. Кран, который поднимает раму в пролет, — это звено, и он забронирован на определенный день, и если рамы нет, то и крана нет, потому что он уходит на другую работу.
 
-The discipline that names this is the critical chain, which Eliyahu Goldratt described in the late 1990s as an application of his theory of constraints to project management. The idea is simple and it is uncomfortable. Every task in a project plan carries a hidden safety margin, because the person who estimates it knows that things go wrong and pads the estimate. When the tasks are chained, the margins do not add up to safety; they add up to delay, because a task that finishes early is followed by a task that starts late, and the margin is consumed by the space between them rather than by the work. The critical chain method pulls the margins out of the individual tasks and puts them into a single buffer at the end of the chain, and then manages the buffer as a number: how much of it has been eaten, by whom, and why.
+Дисциплина, которая это называет, — критическая цепь, которую Элияху Голдратт описал в конце 1990-х как применение своей теории ограничений к управлению проектами. Идея проста и она неудобна. Каждая задача в плане проекта несет скрытый запас прочности, потому что человек, который оценивает ее, знает, что вещи идут не так, и завышает оценку. Когда задачи связаны в цепочку, запасы не складываются в безопасность; они складываются в задержку, потому что задача, которая закончилась рано, следует за задачей, которая начинается поздно, и запас поглощается пространством между ними, а не работой. Метод критической цепи вынимает запасы из отдельных задач и помещает их в один буфер в конце цепи, а затем управляет буфером как числом: сколько его съедено, кем и почему.
 
-For machine 214 the critical chain runs from the release of the drawings through fabrication, assembly, and the factory acceptance test. The frame is on it, and the frame has no float, which is a polite way of saying that any day the frame is late is a day the machine is late.
+Для станка 214 критическая цепь идет от выпуска чертежей через изготовление, сборку и заводские приемочные испытания. Рама на ней, и у рамы нет запаса времени, что является вежливым способом сказать, что любой день, когда рама опаздывает, — это день, когда станок опаздывает.
 
-![Diagram](../../assets/diagrams/d16-project-phases.RU.svg)
+![Диаграмма](../../assets/diagrams/d16-project-phases.RU.svg)
 
-The other thing that is different here is the document. In a plant that makes a thousand identical parts, the drawing is a reference. In a plant that makes one machine, the drawing is the product, and the machine is the drawing made physical. So the documentation is not paperwork around the work; it is the work. There are 1,900 drawings for machine 214, and every one of them has a revision, and the revision on the shop floor has to be the revision in the office, or a man will drill a hole where the previous design had a boss.
+Другое, что здесь отличается, — документ. На заводе, который делает тысячу одинаковых деталей, чертеж — это справочник. На заводе, который делает один станок, чертеж — это продукт, а станок — это чертеж, воплощенный в физике. Так что документация не бумажная волокита вокруг работы; она сама является работой. Для станка 214 есть 1900 чертежей, и у каждого есть ревизия, и ревизия на сборочном цехе должна быть такой же, как ревизия в офисе, иначе человек просверлит отверстие там, где в предыдущем проекте был bosses.
 
-That is what an engineering change is: a decision to make the drawing different, taken after the work has started. It arrives as an ECN, an engineering change notice, with a number and a reason and an effectivity, and the effectivity is the hard part. A change that is easy in week two is expensive in week nine, because by week nine the material is cut. The system's job is to know, for every change, which physical pieces it touches and which it does not, and to make the answer true on the floor before it is true on the screen.
+Вот что такое инженерное изменение: решение сделать чертеж другим, принятое после начала работы. Оно приходит как ECN, уведомление об инженерном изменении, с номером, причиной и эффективностью, и эффективность — это сложная часть. Изменение, которое легко во вторую неделю, дорого в девятую неделю, потому что к девятой неделе материал уже разрезан. Работа системы — знать, для каждого изменения, какие физические детали оно затрагивает, а какие нет, и сделать ответ истинным на цехе до того, как он станет истинным на экране.
 
-And the last thing is the serial number. Machine 214 is one unit with one history, and the history is the as-built record: every subassembly, every test, every non-conformity, every rework, every certificate, tied to the number and kept for twenty years, because the customer will sell trays for twenty years and will call Bertolini every time something squeaks.
+И последнее — серийный номер. Станок 214 — одна единица с одной историей, и история — это запись as-built: каждый сборочный узел, каждый тест, каждое несоответствие, каждая переделка, каждый сертификат, привязанные к номеру и хранящиеся двадцать лет, потому что заказчик будет продавать лотки двадцать лет и будет звонить в Bertolini каждый раз, когда что-то скрипит.
 
-## The Foundry in Modena
+## Литейный завод в Модене
 
-The telephone rings at 9:20, and it is Bassi, who owns the foundry in Modena, and who is sixty-one and has been casting for Bertolini for nineteen years.
+Телефон звонит в 9:20, и это Басси, владелец литейного завода в Модене, которому шестьдесят один год и который литей для Bertolini девятнадцать лет.
 
-"Sofia. The frame has cracked in the mold."
+— София. Рама треснула в форме.
 
-"Say that again."
+— Повтори еще раз.
 
-"It cracked during cooling. A hot tear, on the third leg. It's not a small crack, it's a leg. We have to re-pattern and re-pour. Three weeks."
+— Она треснула во время охлаждения. Горячий разрыв, на третьей ноге. Это не маленькая трещина, это нога. Нам нужно переделать узор и перелить. Три недели.
 
-"Bassi, the machine is in the hall. The bay is empty. The crane is booked for Thursday."
+— Басси, станок в цехе. Пролет пуст. Кран забронирован на четверг.
 
-"I know. I'm sorry. Three weeks."
+— Я знаю. Извини. Три недели.
 
-She puts the phone down and stands in the corridor with her hand still on it. Three weeks on a ninety-day project is a third of the project. She does the arithmetic that every project manager does in the first ten seconds, which is the arithmetic of the penalty clause: 2 percent of the contract value per week late, capped at 10 percent. Two percent of €9.4 million is €188,000 a week, and three weeks is €564,000, and that is before anybody counts the customer's line sitting idle in a field in Bavaria.
+Она кладет трубку и стоит в коридоре, рука все еще на ней. Три недели на девяностодневный проект — это треть проекта. Она делает арифметику, которую делает каждый менеджер проекта в первые десять секунд, которая является арифметикой штрафного пункта: 2 процента от стоимости контракта за неделю задержки, ограниченные 10 процентами. Два процента от 9,4 миллиона евро — 188 000 евро в неделю, и три недели — 564 000 евро, и это до того, как кто-то посчитает простой линии заказчика на поле в Баварии.
 
-Klaus Wagner is in the hall when she comes back. Wagner is the customer's resident engineer, sent from Bavaria for the duration of the build, and he has an office the size of a closet next to the assembly hall and a habit of appearing at exactly the wrong moment, which is his job.
+Клаус Вагнер в цехе, когда она возвращается. Вагнер — резидентный инженер заказчика, присланный из Баварии на время строительства, и у него есть кабинет размером с кладовку рядом с сборочным цехом и привычка появляться в самый неподходящий момент, что и есть его работа.
 
-"The frame?" he says.
+— Рама? — говорит он.
 
-"Hot tear. Three weeks."
+— Горячий разрыв. Три недели.
 
-Wagner looks at bay three for a while. He is not a theatrical man, and he does not say anything about penalties, because he does not have to.
+Вагнер некоторое время смотрит на третий пролет. Он не театральный человек, и он ничего не говорит о штрафах, потому что не должен.
 
-"Then we are late," he says.
+— Тогда мы опоздаем, — говорит он.
 
-"Then we are late," Bertolini says, "unless we are not."
+— Тогда мы опоздаем, — говорит Бер�олини, — если только мы не опоздаем.
 
-At 9:24, while the two of them are still standing at the chalk rectangle, the agent calls Wagner's mobile. It calls the customer's engineer and not the plant's manager, because the first decision that has to be taken is the customer's. In the four minutes since Bassi's call it has done five things: it has confirmed the delay in writing with the foundry, it has rebuilt the assembly sequence around the missing frame, it has computed what the new sequence does to the factory acceptance test, it has opened a second source for castings, and it has drafted the change that the delay makes possible.
+В 9:24, пока они оба еще стоят у мелового прямоугольника, агент звонит Вагнеру на мобильный. Он звонит инженеру заказчика, а не менеджеру завода, потому что первое решение, которое нужно принять, — решение заказчика. За четыре минуты с момента звонка Басси он сделал пять вещей: он подтвердил задержку письменно с литейным заводом, он перестроил последовательность сборки с учетом отсутствующей рамы, он вычислил, что новая последовательность делает с датой заводских приемочных испытаний, он открыл второй источник литья, и он составил изменение, которое делает возможной задержка.
 
-The re-sequencing is the part that matters and the part that is hard to explain to somebody who has not built a machine. The assembly of 214 was planned as a sequence: frame first, then the drive train, then the electrical cabinets, then the hydraulics, then the guards, then the test. With the frame missing, the first step cannot start, and a plan that respects the sequence stops. But the sequence is not the only order in which the work can be done. The electrical cabinets can be built and wired on the bench, because they bolt to the frame at the end. The hydraulic power unit can be assembled and tested on its own skid. The guard panels can be cut and painted. What cannot be done is the alignment of the drive train, which needs the frame to be there and to be level.
+Перепланировка — это та часть, которая имеет значение, и та часть, которую трудно объяснить тому, кто не строил станок. Сборка 214 планировалась как последовательность: сначала рама, затем привод, затем электрические шкафы, затем гидравлика, затем ограждения, затем испытания. С отсутствующей рамой первый шаг не может начаться, и план, который уважает последовательность, останавливается. Но последовательность — не единственный порядок, в котором можно выполнять работу. Электрические шкафы можно собрать и проложить проводку на верстаке, потому что они болтятся к раме в конце. Гидравлический агрегат можно собрать и протестировать на своей собственной раме. Ограждающие панели можно вырезать и покрасить. То, что нельзя сделать, — это выравнивание привода, для которого рама должна быть на месте и быть ровной.
 
-So the agent does not stop the project. It moves 340 hours of work off the critical chain and onto the bench, where it can run in parallel with the foundry, and it leaves the alignment and the final assembly where they are, at the end, waiting for the frame. The effect on the test date is not three weeks. It is nine days, because nine days is the amount of work that genuinely cannot be moved.
+Так что агент не останавливает проект. Он перемещает 340 часов работы с критической цепи на верстак, где она может идти параллельно с литейным заводом, и оставляет выравнивание и окончательную сборку там, где они есть, в конце, ожидая рамы. Влияние на дату испытаний — не три недели. Это девять дней, потому что девять дней — это объем работы, который действительно нельзя переместить.
 
-At 9:41 it opens a second source. There is a foundry in Brescia, Corradi, that has cast for Bertolini before and has capacity in July, and the agent sends it the drawings for the next three frames of this family, not the one in Modena, and asks for a quote and a date. The quote comes back at €7,000 more per frame. That is the price of not having a single point of failure, and it is a price that looks different on the day the single point fails.
+В 9:41 он открывает второй источник. Есть литейный завод в Брешиа, Корради, который уже лил для Бер�олини и имеет мощности в июле, и агент отправляет ему чертежи для следующих трех рам этой семьи, не той, что в Модене, и просит котировку и дату. Котировка возвращается на 7000 евро больше за раму. Это цена отсутствия одной точки отказа, и это цена, которая выглядит иначе в тот день, когда одна точка отказывает.
 
-At 10:05 it opens ECN-311. The bearing housing on the drive end has been the subject of a long argument between Bertolini's engineering department and the customer's, because the original design has a vibration mode at the top of the speed range, and the fix is a heavier housing that would have required re-machining the frame. The frame is being recast anyway. The change can be made for the cost of a drawing revision and a new pattern, instead of the cost of a rework.
+В 10:05 он открывает ECN-311. Корпус подшипника на приводном конце был предметом длительных споров между инженерным отделом Бер�олини и отделом заказчика, потому что исходный проект имеет режим вибрации в верхней части диапазона скоростей, и исправление — более тяжелый корпус, который потребовал бы повторной обработки рамы. Рама все равно переливается. Изменение можно сделать за стоимость ревизии чертежа и нового узора, вместо стоимости переработки.
 
-Wagner takes the call standing in the hall, and he asks three questions, and the third is the one that matters.
+Вагнер принимает звонок, стоя в цехе, и задает три вопроса, и третий — тот, который имеет значение.
 
-"If we accept nine days, what do I tell my board?"
+— Если мы примем девять дней, что я скажу своему совету?
 
-"Tell them the test is on the twenty-first of June and the delivery is on the twenty-sixth, which is the contract date, because we will use the float in the shipping and installation phase. And tell them the bearing housing is revised, and the vibration mode is gone, at no cost."
+— Скажите им, что испытания 21 июня, а поставка 26 июня, что является датой контракта, потому что мы будем использовать запас времени в фазе доставки и монтажа. И скажите им, что корпус подшипника пересмотрен, и режим вибрации исчез, бесплатно.
 
-There is a pause on the line, and Bertolini, who is watching Wagner's face, sees the moment the arithmetic lands. Nine days on the test, zero days on delivery, and a defect fixed for free is a better story than three weeks late and a vibration problem discovered in Bavaria.
+На линии пауза, и Бер�олини, которая наблюдает за лицом Вагнера, видит момент, когда арифметика доходит. Девять дней на испытаниях, ноль дней на поставку, и дефект, исправленный бесплатно, — это лучшая история, чем три недели опоздания и проблема с вибрацией, обнаруженная в Баварии.
 
-"Send me the revised milestone in writing," Wagner says. "Today."
+— Пришлите мне пересмотренную веху письменно, — говорит Вагнер. — Сегодня.
 
-## What the Gantt Would Have Said
+## Что бы сказал Гантт
 
-A traditional MES would have done what project systems do, which is to color the bar red.
+Традиционная MES сделала бы то, что делают проектные системы, — окрасила бы полосу в красный цвет.
 
-At 9:20 the frame's task would have moved, the finish date would have slid, and every dependent task would have slid with it, and the Gantt chart would have shown a cascade of red bars ending in a factory acceptance test three weeks later than planned. That is not nothing. A cascade of red bars is a true statement about the plan, and it is the statement a project manager needs in order to start working.
+В 9:20 задача рамы бы сдвинулась, дата завершения бы сдвинулась, и каждая зависимая задача бы сдвинулась с ней, и диаграмма Гантта показала бы каскад красных полос, заканчивающийся заводскими приемочными испытаниями на три недели позже запланированного. Это не ничего. Каскад красных полос — истинное утверждение о плане, и это утверждение, которое нужно менеджеру проекта, чтобы начать работать.
 
-But the chart would have been a picture of the consequence, not a proposal about the cause. It would not have known that 340 hours of the assembly could be moved to the bench, because that knowledge lives in the routing and in the heads of the fitters, and the routing in the system said *frame first*. It would not have called the foundry in Brescia, because the foundry is a supplier record, not a decision. It would not have opened the ECN, because the ECN is a conversation between two engineering departments. And it would not have called Wagner, because the customer's engineer is a person, and the system had no telephone.
+Но диаграмма была бы картинкой последствий, а не предложением о причине. Она бы не знала, что 340 часов сборки можно переместить на верстак, потому что это знание живет в маршруте и в головах сборщиков, а маршрут в системе говорил *сначала рама*. Она бы не позвонила в литейный завод в Брешиа, потому что литейный завод — это запись поставщика, а не решение. Она бы не открыла ECN, потому что ECN — это разговор между двумя инженерными отделами. И она бы не позвонила Вагнеру, потому что инженер заказчика — это человек, а у системы не было телефона.
 
-So the project manager would have come back from the hall, looked at the red bars, and started telephoning. She would have spent two days on the phone: with the foundry, to see whether three weeks could be two; with the customer, to ask for an extension; with her own production manager, to see whether the bay could be used for something else in the meantime. Two days is not an exaggeration; it is what the arithmetic of a project like this produces, because every call has to be prepared, and every answer changes the plan, and the plan has to be re-drawn before the next call.
+Так что менеджер проекта вернулся бы из цеха, посмотрел бы на красные полосы и начал бы звонить. Она бы провела два дня по телефону: с литейным заводом, чтобы узнать, можно ли три недели сделать двумя; с заказчиком, чтобы попросить продления; со своим менеджером по производству, чтобы узнать, можно ли использовать пролет для чего-то другого в это время. Два дня — это не преувеличение; это то, что производит арифметика проекта такого рода, потому что каждый звонок должен быть подготовлен, и каждый ответ меняет план, и план должен быть перерисован перед следующим звонком.
 
-At the end of the two days she would have got most of what the agent got in forty-five minutes, and she would have got it later, and the delay would have been three weeks instead of nine days, and the penalty would have been €564,000, and the bearing housing would still be the old one.
+К концу двух дней она бы получила большую часть того, что агент получил за сорок пять минут, и она бы получила это позже, и задержка была бы три недели вместо девяти дней, и штраф был бы 564 000 евро, и корпус подшипника остался бы старым.
 
-Here is the log.
+Вот лог.
 
 ```
 09:22:14  frame FC-214-01: hot tear at casting; foundry quotes 21 days
@@ -102,42 +102,42 @@ Here is the log.
 10:05:22  ECN-311 opened: bearing housing rev C; pattern change, no rework
 ```
 
-Seven lines, and the first two are the situation and the last five are the response. A person reading them at the end of the day can reconstruct the whole decision, which is the test I would apply to any log.
+Семь строк, и первые две — ситуация, а последние пять — ответ. Человек, прочитавший их в конце дня, может восстановить всё решение, что является тестом, который я применяю к любому логу.
 
-The objection here is different from the ones in the previous chapters, and it comes from the engineering department. A system that re-sequences assembly, qualifies a second foundry, and opens an engineering change in the first hour is a system that is making three decisions that belong to three different people. The production manager owns the sequence. The purchasing manager owns the second source. The chief engineer owns the ECN. What gives an agent the right to touch all three?
+Возражение здесь отличается от тех, что были в предыдущих главах, и оно исходит из инженерного отдела. Система, которая перепланирует сборку, квалифицирует второй литейный завод и открывает инженерное изменение в первый час, — это система, которая принимает три решения, принадлежащие трем разным людям. Менеджер по производству владеет последовательностью. Менеджер по закупкам владеет вторым источником. Главный инженер владеет ECN. Что дает агенту право трогать все три?
 
-Nothing, unless the envelope says so, and the envelope at Bertolini is written in a way that is worth describing because it is the most conservative one in this book. The agent may re-sequence work inside the hall as long as it does not change a test date or a customer promise; that is the production manager's delegated authority, exercised hourly. It may request a quote from an approved supplier but not place an order above €25,000; the Corradi frames went to the purchasing manager at 11:00 with a recommendation attached. And it may open an ECN but not approve one; ECN-311 went to the chief engineer at 10:40, and he signed it at 14:20 after changing one tolerance.
+Ничего, если только об этом не сказано в конверте, и конверт в Bertolini написан так, что стоит описать, потому что это самый консервативный в этой книге. Агент может перепланировать работу внутри цеха, если это не меняет дату испытаний или обещание заказчику; это делегированная власть менеджера по производству, осуществляемая ежечасно. Он может запросить котировку у утвержденного поставщика, но не разместить заказ свыше 25 000 евро; рамы Корради пошли менеджеру по закупкам в 11:00 с приложенной рекомендацией. И он может открыть ECN, но не утвердить его; ECN-311 пошел главному инженеру в 10:40, и тот подписал его в 14:20 после изменения одного допуска.
 
-What the agent did in the first hour was not decide three things. It prepared three decisions, in the form in which each owner could take them, and it did the part that is pure labor: the arithmetic of the new sequence, the drawings for the quote, the draft of the change. The decisions are taken by people, on the same day, at the times they would have taken them anyway. The difference is that they are taken on Monday instead of Wednesday.
+Что агент сделал в первый час, — это не решил три вещи. Он подготовил три решения, в той форме, в которой каждый владелец мог бы их принять, и сделал ту часть, которая является чистым трудом: арифметику новой последовательности, чертежи для котировки, черновик изменения. Решения принимаются людьми в тот же день, в те времена, когда они бы их приняли в любом случае. Разница в том, что они принимаются в понедельник вместо среды.
 
-## The Arithmetic of Three Weeks
+## Арифметика трех недель
 
-The penalty clause is the easiest arithmetic in the book, and it is worth doing slowly because it explains why project managers age.
+Штрафный пункт — самая легкая арифметика в книге, и стоит сделать это медленно, потому что это объясняет, почему менеджеры проектов стареют.
 
-The contract is €9.4 million. The clause says 2 percent of the contract value for every week of delay, capped at 10 percent. Two percent of €9.4 million is €188,000, and three weeks is €564,000. The cap is €940,000, so a three-week delay is inside the cap and there is no relief in it: the customer takes the money and the supplier takes the loss.
+Контракт составляет 9,4 миллиона евро. Пункт гласит 2 процента от стоимости контракта за каждую неделю задержки, ограниченные 10 процентами. Два процента от 9,4 миллиона евро — 188 000 евро, и три недели — 564 000 евро. Предел составляет 940 000 евро, так что трехнедельная задержка находится внутри предела, и в этом нет облегчения: заказчик берет деньги, а поставщик берет убыток.
 
-Against that, the re-sequencing costs €38,000 in overtime, because the bench work has to be done in the evenings to keep the fitters free for the frame when it arrives, and €11,000 in expedited freight, because two bought components have to be flown instead of shipped. That is €49,000, and it buys back nine days of the test date and all three weeks of the delivery date.
+Против этого, перепланировка стоит 38 000 евро сверхурочных, потому что работа на верстаке должна выполняться по вечерам, чтобы оставить сборщиков свободными для рамы, когда она прибудет, и 11 000 евро ускоренной доставки, потому что два купленных компонента должны быть отправлены самолетом вместо судна. Это 49 000 евро, и это выкупает девять дней даты испытаний и все три недели даты поставки.
 
-The second foundry costs €7,000 more per frame, and there are four frames in the machine family, so €28,000 per machine, and it removes the condition that produced the crisis. Whether that is cheap or expensive depends on how often a foundry cracks a five-ton casting, and the answer at Bertolini was once in nineteen years, which sounds like never until you are the project where the once happened.
+Второй литейный завод стоит на 7 000 евро больше за раму, и в семействе станков четыре рамы, так что 28 000 евро за станок, и это устраняет условие, которое вызвало кризис. Дешево это или дорого, зависит от того, как часто литейный завод трескает пятитонную отливку, и ответ в Bertolini был один раз в девятнадцать лет, что звучит как никогда, пока ты не тот проект, где этот один раз случился.
 
-And then there is the number that never appears in the contract: the customer's line. The machine fills eight thousand trays an hour, and the plant in Bavaria is a field with a slab on it, and every week the machine is late is a week the customer's own launch moves, and a launch that moves costs money that no penalty clause will ever recover. That is why Wagner does not shout about the €564,000. He is not protecting the penalty. He is protecting a date he has already promised to somebody else.
+И затем есть число, которое никогда не появляется в контракте: линия заказчика. Машина наполняет восемь тысяч лотков в час, и завод в Баварии — это поле с плитой на нем, и каждая неделя задержки машины — это неделя, на которую сдвигается собственный запуск заказчика, а запуск, который сдвигается, стоит денег, которые ningún штрафный пункт никогда не вернет. Вот почему Вагнер не кричит о 564 000 евро. Он не защищает штраф. Он защищает дату, которую он уже пообещал кому-то другому.
 
-## Four Million Bricks
+## Четыре миллиона кирпичей
 
-The dome of Santa Maria del Fiore in Florence is the largest masonry dome ever built, and it was built without the thing that everybody assumed a dome needed.
+Купол Санта-Мария-дель-Фьоре во Флоренции — самый большой каменный купол, когда-либо построенный, и он был построен без того, чего, как все предполагали, нужен купол.
 
-Filippo Brunelleschi began it in 1420 and finished it in 1436, and it is forty-five meters across at the base and rises to a height that no centering, no wooden scaffold, could have reached from the floor of the cathedral. The conventional way to build an arch or a dome is to build a wooden frame under it, lay the stone on the frame, and take the frame away when the mortar has set. For the dome of Florence that frame would have required a forest and a fortune, and Brunelleschi did not build it. He built the dome in courses of stone laid in a herringbone pattern, each course supporting the one above it and being supported by the one below, and he built two shells, an inner and an outer, tied to each other by ribs, so that the whole thing was a chain of dependencies in which every element was held by the elements around it.
+Филиппо Брунеллески начал его в 1420 году и закончил в 1436 году, и он имеет сорок пять метров в поперечнике у основания и поднимается на такую высоту, которую никакая центровка, никакая деревянная леса, не могли бы достичь от пола собора. Обычный способ построить арку или купол — построить деревянный каркас под ним, уложить камень на каркас и убрать каркас, когда раствор застынет. Для купола Флоренции этот каркас потребовал бы леса и состояния, и Брунеллески не построил его. Он построил купол рядами камня, уложенными в узор «елочкой», каждый ряд поддерживает тот, что над ним, и поддерживается тем, что ниже, и он построил две оболочки, внутреннюю и внешнюю, связанные друг с другом ребрами, так что всё это было цепочкой зависимостей, в которой каждый элемент удерживался элементами вокруг него.
 
-Four million bricks, more or less, and not one of them could be laid in the wrong order. The dome is a project, not a product: it has a critical chain, and the chain runs through the courses, and if a course is late the whole thing waits, because the next course has nothing to stand on.
+Четыре миллиона кирпичей, примерно, и ни один из них не мог быть уложен в неправильном порядке. Купол — это проект, а не продукт: у него есть критическая цепь, и цепь проходит через ряды, и если ряд опаздывает, всё ждет, потому что следующий ряд не имеет на чем стоять.
 
-The men who built it understood something that the Gantt chart rediscovered five centuries later: in a project, the sequence is the product. You cannot parallelize the laying of a course, but you can parallelize almost everything else, and the art is knowing which is which. Brunelleschi spent years before the first brick was laid on models, on drawings, and on arguments with the wardens of the cathedral, and the arguments were about the sequence, because the sequence was the only thing that could fail.
+Люди, которые строили его, поняли то, что диаграмма Гантта открыла заново через пять столетий: в проекте последовательность — это продукт. Вы не можете параллелизировать укладку ряда, но вы можете параллелизировать почти всё остальное, и искусство в том, чтобы знать, что есть что. Брунеллески провел годы до укладки первого кирпича над моделями, над чертежами и над спорами с надзирателями собора, и споры были о последовательности, потому что последовательность была единственной вещью, которая могла потерпеть неудачу.
 
-Machine 214 is a dome with a serial number. The frame is the course that has to be there before the next one can be laid, and the electrical cabinets are the stones that can be cut and dressed in the yard while the course waits. The difference is that Brunelleschi had no telephone, and no foundry in Brescia, and no way to know at nine in the morning that the casting had torn, and no way to move 340 hours of work to a bench in the same hour. He had a model and a chain of dependencies and a lifetime, and he used them well enough to finish.
+Станок 214 — это купол с серийным номером. Рама — это ряд, который должен быть там, прежде чем следующий ряд можно будет уложить, а электрические шкафы — это камни, которые можно вырезать и обработать во дворе, пока ряд ждет. Разница в том, что у Брунеллески не было телефона, и не было литейного завода в Брешиа, и не было способа узнать в девять утра, что отливка порвалась, и не было способа переместить 340 часов работы на верстак в тот же час. У него была модель и цепочка зависимостей и жизнь, и он использовал их достаточно хорошо, чтобы закончить.
 
-Bertolini has a model too, and it is in the cloud, and it knows the routing, the float, the penalty clause, and the phone number of the customer's engineer. That is not the same as being Brunelleschi. It is the same as having a very good clerk who never sleeps, and in a project business the clerk is where the money is.
+У Бер�олини тоже есть модель, и она в облаке, и она знает маршрут, запас времени, штрафный пункт и номер телефона инженера заказчика. Это не то же самое, что быть Брунеллески. Это то же самое, что иметь очень хорошего клерка, который никогда не спит, и в проектном бизнесе клерк — там, где деньги.
 
-The test on 214 happens on 21 June, and the machine ships on 26 June, and the customer's launch does not move. In the hall, bay three is empty for another three weeks and then it is not, and the crane comes back on a Thursday, and the frame goes in, and the fitters do in nine days what the plan had given them three weeks for, because the bench work is already done.
+Испытания станка 214 проходят 21 июня, и станок отгружается 26 июня, и запуск заказчика не сдвигается. В цехе третий пролет пуст еще три недели, а затем не пуст, и кран возвращается в четверг, и рама устанавливается, и сборщики делают за девять дней то, что план дал им на три недели, потому что работа на верстаке уже сделана.
 
-Some shops make one machine a year. Others make everything once, in batches of one, on machines that are already booked, for customers who need it on Friday.
+Некоторые мастерские делают один станок в год. Другие делают всё один раз, партиями по одной, на станках, которые уже забронированы, для заказчиков, которым нужно это в пятницу.
 
-Officine Valli, in Brescia, has fourteen jobs in its queue and five machines, and at 10:20 on a Tuesday morning one of them loses its spindle.
+Офичине Валли, в Брешиа, имеет четырнадцать заказов в очереди и пять станков, и в 10:20 во вторник утром один из них теряет свой шпиндель.

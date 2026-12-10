@@ -1,6 +1,6 @@
 flowchart TB
-    A["Agent proposal"] --> E["Envelope check"]
-    E -->|inside| X["Act"]
-    E -->|outside| H["Human approval"]
+    A["Proposta dell'agente"] --> E["Controllo busta"]
+    E -->|inside| X["Agisci"]
+    E -->|outside| H["Approvazione umana"]
     H --> X
-    X --> L["Decision log"]
+    X --> L["Registro delle decisioni"]

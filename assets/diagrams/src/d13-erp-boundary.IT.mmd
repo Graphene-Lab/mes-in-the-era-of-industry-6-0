@@ -1,7 +1,7 @@
 flowchart TB
-    ERP["Odoo ERP - money"]
-    MES["MES-Tool - the moment"]
-    ERP -->|orders| MES
-    MES -->|consumptions progress quality cost| ERP
-    MES --> SHOP["Shop floor"]
+    ERP["Odoo ERP - denaro"]
+    MES["MES-Tool - il momento"]
+    ERP -->|ordini| MES
+    MES -->|consumi progresso qualità costo| ERP
+    MES --> SHOP["Piano di produzione"]
     SHOP --> MES
