@@ -1,9 +1,9 @@
 # Appendice B --- La carte des fonctionnalités
 
 
-Cette appendice est le bilan. Chaque capacité listée dans le cahier des charges de travail derrière ce livre --- la liste qu'un MES sérieux est censé couvrir --- apparaît ici, avec une description en langage clair et le chapitre où le livre la traite. La carte n'est pas une spécification et ce n'est pas un tableau de bord. C'est un moyen pour le lecteur de passer d'une capacité qui l'intéresse à la partie de l'argumentation qui en parle.
+Cette annexe est le bilan. Chaque capacité listée dans le cahier des charges de travail derrière ce livre --- la liste qu'un MES sérieux est censé couvrir --- apparaît ici, avec une description en langage clair et le chapitre où le livre la traite. La carte n'est pas une spécification et ce n'est pas un tableau de bord. C'est un moyen pour le lecteur de passer d'une capacité qui l'intéresse à la partie de l'argument qui en discute.
 
-Un mot sur la forme de la liste. La première partie rassemble les capacités que tout système d'exécution de la fabrication est censé avoir, quoi qu'il produise. La deuxième partie rassemble les capacités qui changent selon la forme de production : une verrerie et une usine pharmaceutique n'ont pas besoin du même MES, et la différence n'est pas une question de degré. La dernière section de la deuxième partie est la conclusion que la liste elle-même implique : il n'existe pas de MES universel, seulement un portefeuille de capacités adaptées à une entreprise.
+Un mot sur la forme de la liste. La première partie rassemble les capacités que tout système d'exécution de la fabrication est censé avoir, quoi qu'il produise. La deuxième partie rassemble les capacités qui changent avec la forme de production : une verrerie et une usine pharmaceutique n'ont pas besoin du même MES, et la différence n'est pas une question de degré. La dernière section de la deuxième partie est la conclusion que la liste elle-même implique : il n'existe pas de MES universel, seulement un portefeuille de capacités adaptées à une entreprise.
 
 ## Partie I --- Capacités transversales
 
@@ -55,11 +55,11 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 ### Données, analytique et performance
 
-**Collecte automatisée des données.** Acquisition continue des données de production, d'état machine et de processus. *Où :* Chapitre 9.
+**Collecte automatisée de données.** Acquisition continue des données de production, d'état machine et de processus. *Où :* Chapitre 9.
 
 **Analyse en temps réel.** Tableaux de bord et rapports mis à jour assez rapidement pour agir. *Où :* Chapitres 10 et 25.
 
-**Calcul du TRS.** Disponibilité fois performance fois qualité, calculé automatiquement. *Où :* Chapitres 10 et 14.
+**Calcul de l'OEE.** Disponibilité fois performance fois qualité, calculé automatiquement. *Où :* Chapitres 10 et 14.
 
 **Tableaux de bord et rapports en temps réel.** KPI, statut des commandes et performance de production visibles à mesure qu'ils évoluent. *Où :* Chapitres 10 et 25.
 
@@ -184,20 +184,20 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 ## Partie II --- Capacités par forme de production
 
-### A. Production répétitive, grands volumes
+### A. Production répétitive à haut volume
 
 **Takt time et équilibrage de ligne.** Calculer le rythme que la demande impose et vérifier que chaque station reste dans ce rythme. *Où :* Chapitre 14.
 
-**TRS orienté temps d'arrêt et changement de série.** Concentrer l'amélioration sur les arrêts et les pertes de vitesse, et non sur la variabilité produit. *Où :* Chapitre 14.
+**OEE orienté vers les arrêts et les changements de série.** Concentrer l'amélioration sur les arrêts et les pertes de vitesse, et non sur la variabilité du produit. *Où :* Chapitre 14.
 
 **Qualité comme stabilité de processus (SPC en ligne).** Détecter une dérive avant qu'elle ne produise des rebuts en volume. *Où :* Chapitre 14.
 
 **Maintenance prédictive pour la continuité de ligne.** Anticiper la défaillance qui arrêterait toute la ligne. *Où :* Chapitres 14 et 20.
 
 
-**Gestion des changements de format et de code.** Rendre le changement rapide, codifié et sans erreur de réglage. *Où :* Chapitre 14.
+**Gestion des changements de format et de code.** Rendre le changement rapide, codifié et sans erreurs de réglage. *Où :* Chapitre 14.
 
-**Traçabilité de flux plutôt que traçabilité de projet.** Généalogie au niveau du lot ou de la tranche horaire, sans sérialiser chaque pièce. *Où :* Chapitres 14 et 19.
+**Traçabilité des flux plutôt que traçabilité de projet.** Généalogie au niveau du lot ou de la tranche horaire, sans sérialiser chaque pièce. *Où :* Chapitres 14 et 19.
 
 
 ### B. Production par procédé et par batch
@@ -220,7 +220,7 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 **Une commande, une nomenclature.** Une nomenclature spécifique à la commande, révisée à mesure que le projet évolue. *Où :* Chapitre 16.
 
-**Cycle de vie du projet par phase, sous-ensemble et opération.** Suivre l'avancement par ingénierie, fabrication, assemblage et test. *Où :* Chapitre 16.
+**Cycle de vie du projet par phase, sous-ensemble et opération.** Suivre l'avancement par l'ingénierie, la fabrication, l'assemblage et les tests. *Où :* Chapitre 16.
 
 **Gestion des modifications d'ingénierie en temps réel.** Rendre une modification de conception opérationnelle immédiatement, avec traçabilité document-pièce. *Où :* Chapitre 16.
 
@@ -231,7 +231,7 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 **Documentation technique comme source unique de vérité.** Dessins, spécifications et procédures de test liés à l'unité en construction. *Où :* Chapitre 16.
 
-**Gestion de la Chaîne Critique.** Protéger les dates critiques sous incertitude structurelle plutôt qu'optimiser le rythme de ligne. *Où :* Chapitre 16.
+**Gestion de la Critical Chain.** Protéger les dates critiques sous incertitude structurelle plutôt que d'optimiser le rythme de ligne. *Où :* Chapitre 16.
 
 **Sérialisation native des unités.** Chaque machine ou usine est une entité sérialisée avec un historique complet. *Où :* Chapitre 16.
 
@@ -240,7 +240,7 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 **Variabilité par tâche et par ressource.** Performance distinguée par tâche, par machine et par la combinaison. *Où :* Chapitre 17.
 
-**Itinéraire détaillé et changements fréquents.** Séquences complexes, opérations externes, changements d'outils et de réglages structurés. *Où :* Chapitre 17.
+**Routage détaillé et changements fréquents.** Séquences complexes, opérations externes, changements d'outils et de réglages structurés. *Où :* Chapitre 17.
 
 **Ordonnancement à capacité finie sous fragmentation.** Allouer différentes tâches à des ressources partagées sous contraintes de précédence, d'outillage et de réglage. *Où :* Chapitre 17.
 
@@ -270,7 +270,7 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 **Pas de MES universel.** Les mêmes capacités ont un poids différent selon les formes de production. *Où :* Chapitre 8.
 
-**Sélection par forme de production.** Les grands volumes veulent stabilité, takt et SPC en ligne ; le travail par projet veut nomenclature par commande, coûts et contrôle des modifications. *Où :* Chapitres 14 à 18.
+**Sélection par forme de production.** Le haut volume veut la stabilité, le takt et le SPC en ligne ; le travail par projet veut la nomenclature par commande, les coûts et le contrôle des modifications. *Où :* Chapitres 14 à 18.
 
 **Un portefeuille, pas une liste de contrôle.** Choisir et pondérer les capacités au lieu d'acheter tout le catalogue. *Où :* Chapitres 8 et 29.
 
@@ -279,4 +279,6 @@ Un mot sur la forme de la liste. La première partie rassemble les capacités qu
 
 Lisez la troisième colonne et un motif apparaît. Les capacités ne sont pas réparties uniformément. Un petit nombre de chapitres --- 8, 9, 10, 13, 25 et 27 --- portent l'architecture, parce que l'architecture est là où les capacités sont rendues possibles. Les dix usines portent le reste, parce qu'une capacité n'est réelle que lorsqu'une usine l'utilise par une mauvaise nuit.
 
-La carte montre aussi ce que la liste ne peut pas montrer : aucune de ces capacités, seule, ne décide quoi que ce soit. Un planning est une proposition. Une traçabilité est une mémoire. Un TRS est un score. La décision est l'acte qui les transforme en production, et l'acte est ce dont ce livre a parlé.
+La carte montre aussi ce que la liste ne peut pas montrer : aucune de ces capacités, seule, ne décide de quoi que ce soit. Un planning est une proposition. Une traçabilité est une mémoire. Un OEE est un score. La décision est l'acte qui les transforme en production, et l'acte est ce dont ce livre a parlé.
+
+Les deux entrées architecturales que la première édition avait laissées implicites sont maintenant traitées dans leurs propres sections : *Agent studio and multi-agent orchestration* dans **One Agent or Several** (Chapitre 10), et *Composability and microservices* dans **The Parts That Can Be Replaced** (Chapitre 13). L'index y pointe parce que la distinction entre un agent et plusieurs, et entre un plugin et un service, est architecturale, et non cosmétique.

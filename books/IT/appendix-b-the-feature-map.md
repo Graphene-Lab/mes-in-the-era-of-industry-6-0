@@ -1,4 +1,4 @@
-# Appendice B --- La mappa delle funzionalità
+# Appendice B --- La Mappa delle Funzionalità
 
 
 Questa appendice è il rendiconto. Ogni funzionalità elencata nel brief di lavoro dietro questo libro --- l'elenco che un MES serio è tenuto a coprire --- appare qui, con una descrizione in linguaggio semplice e il capitolo in cui il libro la tratta. La mappa non è una specifica e non è una scheda di valutazione. È un modo per il lettore di passare da una funzionalità che gli sta a cuore alla parte dell'argomento che la discute.
@@ -34,7 +34,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 **Qualità predittiva.** Rilevare le precondizioni o i modelli anomali prima che il difetto appaia. *Dove:* Capitoli 18 e 22.
 
 
-**Gestione della qualità basata sulla correlazione.** Trovare le relazioni tra parametri di processo che precedono un difetto. *Dove:* Capitoli 22 e 25.
+**Gestione della qualità basata sulla correlazione.** Trovare le relazioni tra i parametri di processo che precedono un difetto. *Dove:* Capitoli 22 e 25.
 
 
 ### Integrazione e orchestrazione del sistema
@@ -75,7 +75,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 
 **Accesso ai dati in linguaggio naturale.** Chiedere al MES, allo storico e all'analisi con parole comuni. *Dove:* Capitolo 25.
 
-**Generazione automatica di report e interfacce utente.** Produrre il report operativo o la dashboard di cui una domanda ha bisogno. *Dove:* Capitoli 12 e 25.
+**Generazione automatica di report e UI.** Produrre il report operativo o la dashboard di cui una domanda ha bisogno. *Dove:* Capitoli 12 e 25.
 
 
 ### Manutenzione e gestione degli asset
@@ -136,7 +136,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 
 **Navigazione e localizzazione dei materiali.** Guidare l'operatore alla posizione esatta di un componente. *Dove:* Capitolo 26.
 
-**Visualizzazione dei dati di processo in AR.** Sovrapposizione di dati live sull'attrezzatura o sul pezzo. *Dove:* Capitolo 26.
+**Visualizzazione dei dati di processo in AR.** Sovrapporre dati live all'attrezzatura o al pezzo. *Dove:* Capitolo 26.
 
 **Formazione XR immersiva.** Formazione su procedure complesse e scenari di emergenza in realtà estesa. *Dove:* Capitolo 26.
 
@@ -186,7 +186,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 
 ### A. Produzione ripetitiva ad alto volume
 
-**Takt time e bilanciamento di linea.** Calcolare il ritmo imposto dalla domanda e verificare che ogni stazione vi rimanga dentro. *Dove:* Capitolo 14.
+**Takt time e bilanciamento di linea.** Calcolare il ritmo che la domanda impone e verificare che ogni stazione vi rimanga dentro. *Dove:* Capitolo 14.
 
 **OEE orientato a fermi e cambi formato.** Concentrare il miglioramento su fermi e perdite di velocità, non sulla variabilità del prodotto. *Dove:* Capitolo 14.
 
@@ -195,7 +195,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 **Manutenzione predittiva per la continuità di linea.** Anticipare il guasto che fermerebbe l'intera linea. *Dove:* Capitoli 14 e 20.
 
 
-**Gestione del cambio formato e codice.** Rendere il cambio veloce, codificato e privo di errori di impostazione. *Dove:* Capitolo 14.
+**Gestione del cambio formato e del cambio codice.** Rendere il cambio veloce, codificato e privo di errori di impostazione. *Dove:* Capitolo 14.
 
 **Tracciabilità del flusso piuttosto che tracciabilità di progetto.** Genealogia a livello di lotto o fascia oraria, senza serializzare ogni pezzo. *Dove:* Capitoli 14 e 19.
 
@@ -218,7 +218,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 
 ### C. Produzione basata su progetti e engineer-to-order
 
-**Un ordine, una distinta base.** Una distinta base specifica per l'ordine, rivista man mano che il progetto evolve. *Dove:* Capitolo 16.
+**Un ordine, una distinta base.** Una distinta materiali specifica per l'ordine, revisionata man mano che il progetto evolve. *Dove:* Capitolo 16.
 
 **Ciclo di vita del progetto per fase, sottosmontaggio e operazione.** Tracciare l'avanzamento per ingegneria, fabbricazione, assemblaggio e test. *Dove:* Capitolo 16.
 
@@ -227,7 +227,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 **Pianificazione a capacità finita e conflitti di progetto.** Allocare risorse scarse per priorità, scadenza, dipendenza e rischio. *Dove:* Capitolo 16.
 
 
-**Controllo dei costi di progetto in tempo reale.** Attribuire materiali, manodopera, subappalto ed energia al progetto, e vedere lo scarto in anticipo. *Dove:* Capitolo 16.
+**Controllo dei costi di progetto in tempo reale.** Attribuire materiali, manodopera, subappalto ed energia al progetto, e vedere la deriva in anticipo. *Dove:* Capitolo 16.
 
 **Documentazione tecnica come unica fonte di verità.** Disegni, specifiche e procedure di test collegati all'unità in costruzione. *Dove:* Capitolo 16.
 
@@ -236,7 +236,7 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 **Serializzazione nativa dell'unità.** Ogni macchina o impianto è un'entità serializzata con una storia completa. *Dove:* Capitolo 16.
 
 
-### D. Produzione job-shop e alta varietà, basso volume
+### D. Produzione in officina meccanica e alta varietà, basso volume
 
 **Variabilità per commessa e per risorsa.** Performance distinta per commessa, per macchina e per la combinazione. *Dove:* Capitolo 17.
 
@@ -277,6 +277,8 @@ Una parola sulla forma dell'elenco. La prima parte raccoglie le funzionalità ch
 
 ## Cosa mostra la mappa
 
-Leggendo la terza colonna emerge uno schema. Le funzionalità non sono distribuite uniformemente. Un piccolo numero di capitoli --- 8, 9, 10, 13, 25 e 27 --- regge l'architettura, perché l'architettura è dove le funzionalità vengono rese possibili. Le dieci fabbriche reggono il resto, perché una funzionalità è reale solo quando uno stabilimento la usa in una brutta notte.
+Leggendo la terza colonna appare uno schema. Le funzionalità non sono distribuite uniformemente. Un piccolo numero di capitoli --- 8, 9, 10, 13, 25 e 27 --- regge l'architettura, perché l'architettura è dove le funzionalità vengono rese possibili. Le dieci fabbriche reggono il resto, perché una funzionalità è reale solo quando uno stabilimento la usa in una brutta notte.
 
 La mappa mostra anche ciò che l'elenco non può mostrare: nessuna di queste funzionalità, da sola, decide nulla. Un programma è una proposta. Una traccia è un ricordo. Un OEE è un punteggio. La decisione è l'atto che li trasforma in produzione, e l'atto è ciò di cui questo libro ha parlato.
+
+Le due voci architetturali che la prima edizione aveva lasciato implicite sono ora trattate in sezioni proprie: *Agent studio e orchestrazione multi-agente* in **Un Agente o Diversi** (Capitolo 10), e *Composabilità e microservices* in **Le Parti Che Possono Essere Sostituite** (Capitolo 13). L'indice punta lì perché la distinzione tra un agente e diversi, e tra un plugin e un servizio, è architetturale, non estetica.

@@ -3,7 +3,7 @@
 
 Dieser Anhang ist die Abrechnung. Jede Fähigkeit, die im Arbeitsbrief hinter diesem Buch aufgeführt ist --- die Liste, die ein ernsthaftes MES abdecken soll --- erscheint hier, mit einer Beschreibung in einfacher Sprache und dem Kapitel, in dem das Buch sie behandelt. Die Map ist keine Spezifikation und sie ist keine Punkteliste. Sie ist ein Weg für den Leser, von einer Fähigkeit, die ihm wichtig ist, zu dem Teil des Arguments zu gelangen, der sie behandelt.
 
-Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes Manufacturing Execution System haben soll, egal was es produziert. Der zweite Teil sammelt die Fähigkeiten, die sich mit der Form der Produktion ändern: Eine Glashütte und eine Pharmafabrik brauchen nicht dasselbe MES, und der Unterschied ist keine Frage des Grades. Der letzte Abschnitt des zweiten Teils ist die Schlussfolgerung, die die Liste selbst impliziert: Es gibt kein universelles MES, nur ein Portfolio an Fähigkeiten, die auf ein Unternehmen zugeschnitten sind.
+Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes Manufacturing Execution System haben soll, egal was es herstellt. Der zweite Teil sammelt die Fähigkeiten, die sich mit der Form der Produktion ändern: Eine Glashütte und eine Pharmafabrik brauchen nicht dasselbe MES, und der Unterschied ist keine Frage des Grades. Der letzte Abschnitt des zweiten Teils ist die Schlussfolgerung, die die Liste selbst impliziert: Es gibt kein universelles MES, nur ein Portfolio an Fähigkeiten, die auf ein Unternehmen zugeschnitten sind.
 
 ## Teil I --- Querschnittsfähigkeiten
 
@@ -18,7 +18,7 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 **Ressourcen- und Personalmanagement.** Maschinen, Ausrüstung, Fähigkeiten und Arbeitslast zuweisen, ohne etwas zu überlasten. *Wo:* Kapitel 10 und 26.
 
 
-**Dokumenten- und Arbeitsanweisungssteuerung.** Die richtige Zeichnung, das richtige Verfahren und die richtige Anweisung an jeden Vorgang liefern. *Wo:* Kapitel 12 und 26.
+**Dokument- und Arbeitsanweisungssteuerung.** Die richtige Zeichnung, das richtige Verfahren und die richtige Anweisung an jede Operation liefern. *Wo:* Kapitel 12 und 26.
 
 **End-to-End-Orchestrierung.** Aufträge, Materialien, Ressourcen, Qualität und Maschinen als einen Fluss koordinieren. *Wo:* Kapitel 10 und 13.
 
@@ -27,7 +27,7 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **In-Prozess-Qualitätsmanagement.** Qualitätsparameter in Echtzeit überwachen, vom Wareneingang bis zum Endtest. *Wo:* Kapitel 14 und 19.
 
-**Track and Trace, Genealogie.** Jede Komponente, nach Los, Seriennummer oder Charge, mit Vorgängen, Maschinen, Personen und Parametern verknüpfen. *Wo:* Kapitel 15, 18 und 19.
+**Track and Trace, Genealogie.** Jede Komponente, nach Los, Seriennummer oder Charge, mit Operationen, Maschinen, Personen und Parametern verknüpfen. *Wo:* Kapitel 15, 18 und 19.
 
 **Vollständige Rekonstruktion der Produktgeschichte.** Rückrufe, regulatorische Compliance und Ursachenanalyse aus der Aufzeichnung unterstützen. *Wo:* Kapitel 15 und 19.
 
@@ -50,10 +50,10 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **Konfigurierbarkeit, Low-Code und No-Code.** Flows, Regeln und Schnittstellen anpassen, ohne jedes Mal ein Softwareprojekt zu starten. *Wo:* Kapitel 8 und 21.
 
-**Interoperabilität und Komposabilität.** Modulare Integration in komplexe IT- und OT-Ökosysteme. *Wo:* Kapitel 8 und 13.
+**Interoperabilität und Komposibilität.** Modulare Integration in komplexe IT- und OT-Ökosysteme. *Wo:* Kapitel 8 und 13.
 
 
-### Daten, Analytik und Performance
+### Daten, Analytik und Leistung
 
 **Automatisierte Datenerfassung.** Kontinuierliche Erfassung von Produktions-, Maschinenzustands- und Prozessdaten. *Wo:* Kapitel 9.
 
@@ -61,19 +61,19 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **OEE-Berechnung.** Verfügbarkeit mal Leistung mal Qualität, automatisch berechnet. *Wo:* Kapitel 10 und 14.
 
-**Echtzeit-Dashboards und -Berichte.** KPI, Auftragsstatus und Produktionsleistung sichtbar, während sie sich ändern. *Wo:* Kapitel 10 und 25.
+**Echtzeit-Dashboards und Berichte.** KPI, Auftragsstatus und Produktionsleistung sichtbar, während sie sich ändern. *Wo:* Kapitel 10 und 25.
 
 
 **Fortgeschrittene und prädiktive Analytik.** Geschichte und Modelle nutzen, um zu sagen, was wahrscheinlich als Nächstes passiert. *Wo:* Kapitel 22 und 25.
 
-**Präskriptive und Prozessanalytik.** Engpässe identifizieren und die Maßnahme vorschreiben, die sie beseitigt. *Wo:* Kapitel 25.
+**Präskriptive und Prozessanalytik.** Engpässe identifizieren und die Aktion verschreiben, die sie entfernt. *Wo:* Kapitel 25.
 
 **Prozessintelligenz.** Den Prozess so abbauen, wie er tatsächlich ausgeführt wird, und ihn mit dem Design vergleichen. *Wo:* Kapitel 25.
 
 **Wissensgraph und Data Fabric.** Semantische Verknüpfungen zwischen Aufträgen, Materialien, Maschinen, Personen und Fehlern. *Wo:* Kapitel 25.
 
 
-**Natürlicher Sprachzugriff auf Daten.** Das MES, den Historiker und die Analytik in gewöhnlichen Worten befragen. *Wo:* Kapitel 25.
+**Natürlicher Sprachzugriff auf Daten.** Den MES, den Historiker und die Analytik in gewöhnlichen Worten fragen. *Wo:* Kapitel 25.
 
 **Automatische Berichts- und UI-Erzeugung.** Den operativen Bericht oder das Dashboard erzeugen, das eine Frage benötigt. *Wo:* Kapitel 12 und 25.
 
@@ -84,18 +84,18 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **Maschinenzustandsüberwachung.** Stopps und ihre Auswirkungen in Echtzeit erkennen. *Wo:* Kapitel 10 und 20.
 
-**Prädiktive und präskriptive Wartung.** Einen Ausfall vorhersagen und die korrigierende Maßnahme benennen. *Wo:* Kapitel 20.
+**Prädiktive und präskriptive Wartung.** Einen Ausfall vorhersagen und die korrigierende Aktion benennen. *Wo:* Kapitel 20.
 
 
-### Künstliche Intelligenz, Maschinelles Lernen und Agentic AI
+### Künstliche Intelligenz, Maschinelles Lernen und agentische KI
 
-**KI- und Maschinelles-Lernen-Integration.** Konfiguration automatisieren, Prozesse optimieren und analysieren, was als Nächstes kommt. *Wo:* Kapitel 8 und 22.
+**KI- und Maschinellen-Lern-Integration.** Konfiguration automatisieren, Prozesse optimieren und analysieren, was als Nächstes kommt. *Wo:* Kapitel 8 und 22.
 
-**Autonome KI-Agenten.** Ein Ziel akzeptieren, es zerlegen, Werkzeuge auswählen, handeln und den Plan anpassen. *Wo:* Kapitel 5 und 10.
+**Autonome KI-Agenten.** Ein Ziel akzeptieren, es zerlegen, Werkzeuge wählen, handeln und den Plan anpassen. *Wo:* Kapitel 5 und 10.
 
 **Agent-Studio und Multi-Agent-Orchestrierung.** Vorgefertigte oder benutzerdefinierte Agenten über komplexe Workflows verteilen. *Wo:* Kapitel 10 und 27.
 
-**LLM-gestützte Konfiguration.** Arbeitsanweisungen und Konfiguration aus bestehenden Dokumenten generieren. *Wo:* Kapitel 8 und 29.
+**LLM-gestützte Konfiguration.** Arbeitsanweisungen und Konfiguration aus bestehenden Dokumenten erzeugen. *Wo:* Kapitel 8 und 29.
 
 
 **Model Context Protocol als KI-Governance.** Verantwortungsgrenzen, menschliche Aufsicht und Auditierbarkeit definieren. *Wo:* Kapitel 27.
@@ -111,12 +111,12 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **Golden-Batch-Replikation.** Die Bedingungen einer optimalen Charge finden und reproduzieren. *Wo:* Kapitel 24.
 
-**Immersives Training.** Digital-Zwilling-Umgebungen in AR und VR für komplexe Verfahren. *Wo:* Kapitel 26.
+**Immersives Training.** Digitaler-Zwilling-Umgebungen in AR und VR für komplexe Verfahren. *Wo:* Kapitel 26.
 
 
 ### IIoT, Edge Computing und fortschrittliche Konnektivität
 
-**Edge-Verarbeitung für ultraniedrige Latenz.** Modelle und Steuerungslogik an der Maschine ausführen, nicht in der Cloud. *Wo:* Kapitel 7 und 9.
+**Edge-Verarbeitung für ultra-niedrige Latenz.** Modelle und Steuerungslogik an der Maschine ausführen, nicht in der Cloud. *Wo:* Kapitel 7 und 9.
 
 **Unified Namespace und Streaming.** Eine kohärente, Echtzeit-Datenschicht zwischen OT und IT, mit einer Verbindung zum Broker. *Wo:* Kapitel 9.
 
@@ -141,13 +141,13 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 **Immersives XR-Training.** Training zu komplexen Verfahren und Notfallszenarien in erweiterter Realität. *Wo:* Kapitel 26.
 
 
-### Softwarearchitektur, Komposabilität und Low-Code
+### Softwarearchitektur, Komposibilität und Low-Code
 
 **Cloud- und SaaS-Architekturen.** Skalierbarkeit, Fernzugriff und niedrigere Startkosten. *Wo:* Kapitel 7.
 
-**Modularität und Komposabilität.** Nur die benötigten Funktionen implementieren und sie in das bestehende Ökosystem integrieren. *Wo:* Kapitel 8.
+**Modularität und Komposibilität.** Nur die benötigten Funktionen implementieren und sie in das bestehende Ökosystem integrieren. *Wo:* Kapitel 8.
 
-**Komposabilität und Microservices.** Unabhängige Dienste über offene APIs zusammenstellen und neu konfigurieren. *Wo:* Kapitel 8 und 13.
+**Komposibilität und Microservices.** Unabhängige Dienste über offene APIs zusammenstellen und neu konfigurieren. *Wo:* Kapitel 8 und 13.
 
 **Low-Code- und No-Code-Erweiterbarkeit.** Geschäftsanwendern erlauben, Schnittstellen, Flows und Logik zu ändern. *Wo:* Kapitel 21 und 29.
 
@@ -163,7 +163,7 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **Cyber-Hardening und Zertifizierung.** Konformität mit IEC 62443-4-1 und vereinfachte Updates. *Wo:* Kapitel 7 und 27.
 
-**KI-Governance und menschliche Aufsicht.** Leitplanken, Auditierbarkeit und eine Spur jeder Entscheidung. *Wo:* Kapitel 27.
+**KI-Governance und menschliche Aufsicht.** Guardrails, Auditierbarkeit und eine Spur jeder Entscheidung. *Wo:* Kapitel 27.
 
 
 ### Nachhaltigkeit und menschenzentrierte Produktion
@@ -174,10 +174,10 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 **Optimierung basierend auf menschlichen Metriken.** Empfehlungen, die Wohlbefinden und kognitive Last berücksichtigen. *Wo:* Kapitel 23 und 26.
 
-**Menschlicher digitaler Zwilling mit kognitiven Daten.** Neuroergonomische Planung anhand eines Modells der Belastung der Person. *Wo:* Kapitel 26.
+**Menschlicher digitaler Zwilling mit kognitiven Daten.** Neuroergonomische Planung aus einem Modell der Last der Person. *Wo:* Kapitel 26.
 
 
-**Reduktion der kognitiven Last durch kontextuelle Schnittstellen.** Weniger anzeigen, zum richtigen Zeitpunkt, in der richtigen Form. *Wo:* Kapitel 26.
+**Reduktion der kognitiven Last durch kontextuelle Schnittstellen.** Weniger anzeigen, zum richtigen Moment, in der richtigen Form. *Wo:* Kapitel 26.
 
 **Inklusive und adaptive Schnittstellen.** HMI, die Unterschiede in Alter, Fähigkeit und Neurotyp berücksichtigt. *Wo:* Kapitel 26.
 
@@ -218,65 +218,67 @@ Ein Wort zur Form der Liste. Der erste Teil sammelt die Fähigkeiten, die jedes 
 
 ### C. Projektbasierte und engineer-to-order-Produktion
 
-**Ein-Auftrag-eine-Stückliste.** Eine projektspezifische Stückliste, die mit dem Projekt fortentwickelt wird. *Wo:* Kapitel 16.
+**One-order-one-BOM.** Eine Stückliste, die spezifisch für den Auftrag ist und mit dem Projekt überarbeitet wird. *Wo:* Kapitel 16.
 
-**Projektlebenszyklus nach Phase, Baugruppe und Vorgang.** Fortschritt nach Engineering, Fertigung, Montage und Test verfolgen. *Wo:* Kapitel 16.
+**Projektlebenszyklus nach Phase, Baugruppe und Operation.** Fortschritt nach Engineering, Fertigung, Montage und Test verfolgen. *Wo:* Kapitel 16.
 
 **Engineering Change Management in Echtzeit.** Eine Designänderung sofort operativ machen, mit Dokument-zu-Teil-Rückverfolgbarkeit. *Wo:* Kapitel 16.
 
 **Endkapazitätsplanung und Projektkonflikte.** Knappe Ressourcen nach Priorität, Frist, Abhängigkeit und Risiko zuweisen. *Wo:* Kapitel 16.
 
 
-**Echtzeit-Projektkostenkontrolle.** Materialien, Arbeit, Unterauftrag und Energie dem Projekt zuordnen und die Abweichung früh erkennen. *Wo:* Kapitel 16.
+**Echtzeit-Projektkostenkontrolle.** Materialien, Arbeit, Unterauftrag und Energie dem Projekt zuordnen und die Drift früh erkennen. *Wo:* Kapitel 16.
 
-**Technische Dokumentation als einzelne Wahrheitsquelle.** Zeichnungen, Spezifikationen und Testverfahren mit der im Bau befindlichen Einheit verknüpfen. *Wo:* Kapitel 16.
+**Technische Dokumentation als Single Source of Truth.** Zeichnungen, Spezifikationen und Testverfahren mit der im Bau befindlichen Einheit verknüpfen. *Wo:* Kapitel 16.
 
-**Critical-Chain-Management.** Kritische Termine unter struktureller Unsicherheit schützen, anstatt den Linienrhythmus zu optimieren. *Wo:* Kapitel 16.
+**Critical Chain Management.** Kritische Termine unter struktureller Unsicherheit schützen, anstatt den Linienrhythmus zu optimieren. *Wo:* Kapitel 16.
 
 **Native Einheitsserialisierung.** Jede Maschine oder Anlage ist eine serialisierte Entität mit einer vollständigen Historie. *Wo:* Kapitel 16.
 
 
-### D. Job-Shop und High-Mix-Low-Volume-Produktion
+### D. Job-Shop und High-Mix, Low-Volume-Produktion
 
-**Variabilität pro Auftrag und pro Ressource.** Leistung unterschieden nach Auftrag, nach Maschine und nach der Kombination. *Wo:* Kapitel 17.
+**Variabilität pro Job und pro Ressource.** Leistung unterschieden nach Job, nach Maschine und nach der Kombination. *Wo:* Kapitel 17.
 
-**Detaillierte Routenführung und häufige Rüstungen.** Komplexe Sequenzen, externe Vorgänge, strukturierte Rüst- und Werkzeugwechsel. *Wo:* Kapitel 17.
+**Detaillierte Routenführung und häufige Rüstungen.** Komplexe Sequenzen, externe Operationen, strukturierte Rüst- und Werkzeugwechsel. *Wo:* Kapitel 17.
 
-**Endkapazitätsplanung unter Fragmentierung.** Verschiedene Aufträge an gemeinsamen Ressourcen unter Vorrang-, Werkzeug- und Rüstbeschränkungen zuweisen. *Wo:* Kapitel 17.
+**Endkapazitätsplanung unter Fragmentierung.** Verschiedene Jobs auf gemeinsamen Ressourcen unter Vorrang-, Werkzeug- und Rüstbeschränkungen zuweisen. *Wo:* Kapitel 17.
 
-**Auftrags- und Serienrückverfolgbarkeit.** Die Geschichte jedes Stücks oder Auftrags rekonstruieren, einschließlich ausgelagerter Vorgänge. *Wo:* Kapitel 17.
-
-
-**Dokumentation pro Code.** Die richtige Zeichnung, das richtige NC-Programm und die richtige Anweisung an jeden Vorgang liefern. *Wo:* Kapitel 17.
-
-**Sichtbarkeit auf fragmentiertem WIP.** Sehen, wo sich jeder Auftrag in einem Fluss befindet, der keine Linie ist. *Wo:* Kapitel 17.
+**Job- und Serienrückverfolgbarkeit.** Die Geschichte jedes Stücks oder Jobs rekonstruieren, einschließlich ausgelagerter Operationen. *Wo:* Kapitel 17.
 
 
-### E. Assemble-to-Order und konfigurierte Produktion
+**Dokumentation pro Code.** Die richtige Zeichnung, das richtige NC-Programm und die richtige Anweisung an jede Operation liefern. *Wo:* Kapitel 17.
+
+**Sichtbarkeit auf fragmentiertem WIP.** Sehen, wo sich jeder Job in einem Fluss befindet, der keine Linie ist. *Wo:* Kapitel 17.
+
+
+### E. Assemble-to-order und konfigurierte Produktion
 
 **Konfiguration in Arbeitsanweisungen übersetzen.** ERP-Optionen in variantenspezifische Anweisungen, Rüstungen und Sequenzen umwandeln. *Wo:* Kapitel 18.
 
-**Serialisierte Komponenten und Komponenten-Genealogie.** Die kritische Komponente verfolgen, nicht nur das Los, für Konformität und Rückrufe. *Wo:* Kapitel 18.
+**Serialisierte Komponenten und Komponenten-Genealogie.** Die kritische Komponente zurückverfolgen, nicht nur das Los, für Konformität und Rückrufe. *Wo:* Kapitel 18.
 
-**Häufige Engineering-Änderungen und kurze Lebenszyklen.** Neue Revisionen schnell aufnehmen und die Markteinführung neuer Produkte verkürzen. *Wo:* Kapitel 18.
+**Häufige Engineering-Änderungen und kurze Lebenszyklen.** Neue Revisionen schnell aufnehmen und die Einführung neuer Produkte verkürzen. *Wo:* Kapitel 18.
 
-**Mixed-Model-Linienausgleich.** Verschiedene Varianten in Sequenz ausführen, ohne den Rhythmus zu verlieren. *Wo:* Kapitel 18.
+**Mixed-Modell-Linienausgleich.** Verschiedene Varianten in Sequenz ausführen, ohne den Rhythmus zu verlieren. *Wo:* Kapitel 18.
 
 
-**Variantenbezogene Qualitätskontrolle.** Die Toleranzen und Annahmeregeln anwenden, die zu dieser Konfiguration gehören. *Wo:* Kapitel 18.
+**Variantenlevel-Qualitätskontrolle.** Die Toleranzen und Annahmeregeln anwenden, die zu dieser Konfiguration gehören. *Wo:* Kapitel 18.
 
 
 ### F. Das MES als Maßanzug
 
-**Kein universelles MES.** Dieselbe Fähigkeit hat in verschiedenen Produktionsformen unterschiedliches Gewicht. *Wo:* Kapitel 8.
+**Kein universelles MES.** Dieselben Fähigkeiten haben in verschiedenen Produktionsformen unterschiedliches Gewicht. *Wo:* Kapitel 8.
 
-**Auswahl nach Produktionsform.** Hochvolumen will Stabilität, Takt und in-line SPC; Projektarbeit will Stückliste-nach-Auftrag, Kosten- und Änderungssteuerung. *Wo:* Kapitel 14 bis 18.
+**Auswahl nach Produktionsform.** Hochvolumen will Stabilität, Takt und in-line SPC; Projektarbeit will BOM-by-order, Kosten- und Änderungssteuerung. *Wo:* Kapitel 14 bis 18.
 
-**Ein Portfolio, keine Checkliste.** Fähigkeiten auswählen und gewichten, statt den gesamten Katalog zu kaufen. *Wo:* Kapitel 8 und 29.
+**Ein Portfolio, keine Checkliste.** Fähigkeiten auswählen und gewichten, anstatt den gesamten Katalog zu kaufen. *Wo:* Kapitel 8 und 29.
 
 
 ## Was die Map zeigt
 
-Lesen Sie die dritte Spalte hinunter, und ein Muster erscheint. Die Fähigkeiten sind nicht gleichmäßig verteilt. Eine kleine Anzahl von Kapiteln --- 8, 9, 10, 13, 25 und 27 --- trägt die Architektur, weil die Architektur ist, wo die Fähigkeiten ermöglicht werden. Die zehn Fabriken tragen den Rest, weil eine Fähigkeit erst dann real ist, wenn ein Werk sie in einer schlechten Nacht einsetzt.
+Lesen Sie die dritte Spalte hinunter, und ein Muster erscheint. Die Fähigkeiten sind nicht gleichmäßig verteilt. Eine kleine Anzahl von Kapiteln --- 8, 9, 10, 13, 25 und 27 --- trägt die Architektur, weil die Architektur ist, wo die Fähigkeiten ermöglicht werden. Die zehn Fabriken tragen den Rest, weil eine Fähigkeit erst dann real ist, wenn ein Werk sie in einer schlechten Nacht nutzt.
 
 Die Map zeigt auch, was die Liste nicht zeigen kann: Keine dieser Fähigkeiten entscheidet allein über irgendetwas. Ein Zeitplan ist ein Vorschlag. Eine Rückverfolgbarkeit ist eine Erinnerung. Ein OEE ist eine Punktzahl. Die Entscheidung ist der Akt, der sie in Produktion verwandelt, und der Akt ist es, worum es in diesem Buch geht.
+
+Die zwei architektonischen Einträge, die die erste Ausgabe implizit ließ, werden nun in eigenen Abschnitten behandelt: *Agent-Studio und Multi-Agent-Orchestrierung* in **One Agent or Several** (Kapitel 10), und *Komposibilität und Microservices* in **The Parts That Can Be Replaced** (Kapitel 13). Der Index verweist dorthin, weil der Unterschied zwischen einem Agenten und mehreren, und zwischen einem Plugin und einem Dienst, architektonisch ist, nicht kosmetisch.

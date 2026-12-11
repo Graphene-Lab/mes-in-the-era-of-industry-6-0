@@ -63,6 +63,14 @@ The first three steps are John Boyd's, compressed, and I have described them in 
 
 There is a second thing in the diagram, and it is the arrow that goes out of the loop to a person. That arrow is the envelope. Most of the time the loop closes on itself, and nobody is involved, and that is the design working. Sometimes the loop reaches a condition it is not allowed to handle, and then it stops and calls somebody, and the somebody is named in advance, and the call is the most important output of the night.
 
+## One Agent or Several
+
+The loop I have described is one agent. A plant can also run several: a scheduling agent that owns the sequence, a quality agent that owns the holds and the investigations, a maintenance agent that owns the assets, and a supervisor agent that gives them objectives and arbitrates when they disagree. The industry calls the arrangement multi-agent orchestration, and the tool that assembles it an agent studio. It is a real architecture, and it has a real use: when the envelopes are genuinely different, and when the specialists need different memories, different tools and different review rules, separating them is clearer than one agent with eighty tools.
+
+At Vetreria Bosco the choice was the other one. The reason is not that the plant is small. It is that the decisions are coupled: the changeover move that protects the furnace is the same decision that protects the order, and the order is the same decision that decides whether the cullet ratio can be changed. Two agents with two envelopes would have to negotiate that coupling, and the negotiation would be a new process with its own latency and its own failure modes. One agent with one memory and a single log kept the coupling inside one decision. A company that runs four agents does not get four times the intelligence; it gets four opinions and a meeting.
+
+The rule I would give a plant is the one the book gives for tools: split when the envelope splits. If the quality agent may hold a batch and the scheduling agent may not, the boundary is real and the separation is honest. If both may do everything, the separation is a diagram, not an architecture. And whichever shape is chosen, the orchestration has to be written down: who gives the objective, who arbitrates, what happens when two agents propose incompatible actions, and which log is the one an auditor reads. A multi-agent system without that page is not an architecture. It is an argument with a token budget.
+
 ## What It May Never Do Alone
 
 The envelope at the glassworks has four lines that the agent may not cross, and I want to state them because they are the reason a plant manager signed the page.

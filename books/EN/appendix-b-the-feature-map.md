@@ -280,3 +280,5 @@ A word about the shape of the list. The first part collects the capabilities tha
 Read down the third column and a pattern appears. The capabilities are not distributed evenly. A small number of chapters --- 8, 9, 10, 13, 25 and 27 --- carry the architecture, because the architecture is where the capabilities are made possible. The ten factories carry the rest, because a capability is only real when a plant uses it on a bad night.
 
 The map also shows what the list cannot show: none of these capabilities, alone, decides anything. A schedule is a proposal. A trace is a memory. An OEE is a score. The decision is the act that turns them into production, and the act is what this book has been about.
+
+The two architectural entries that the first edition left implicit are now treated in their own sections: *Agent studio and multi-agent orchestration* in **One Agent or Several** (Chapter 10), and *Composability and microservices* in **The Parts That Can Be Replaced** (Chapter 13). The index points there because the distinction between one agent and several, and between a plugin and a service, is architectural, not cosmetic.

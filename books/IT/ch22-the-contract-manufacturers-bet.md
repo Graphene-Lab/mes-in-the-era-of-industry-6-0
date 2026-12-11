@@ -2,9 +2,9 @@
 
 Davide Lo Presti è in piedi in un corridoio che sa di aria filtrata e alcol isopropilico, indossando una tuta che non è la sua. Sono le 06:20 del mattino.
 
-Il rituale dura undici minuti e lo ha eseguito quattromila volte. Copriscarpe, poi la tuta a tenuta, poi il cappuccio, poi la mascherina, poi gli occhiali, poi i guanti, e tra ogni strato una pausa davanti a uno specchio per verificare che nulla sia esposto. Sul muro c'è una tabella con la fotografia di un operatore correttamente vestito e un cerchio rosso attorno al polso, dove una manica si alza. Il corridoio è bianco, la luce è bianca, e l'unico suono è l'unità di trattamento dell'aria che spinge dodici metri cubi al secondo attraverso un filtro che rimuove tutto ciò che è più grande di un decimo di micron.
+Il rituale dura undici minuti e lo ha eseguito quattromila volte. Copriscarpe, poi la tuta a tenuta, poi il cappuccio, poi la maschera, poi gli occhiali, poi i guanti, e tra ogni strato una pausa davanti a uno specchio per verificare che nulla sia esposto. Sul muro c'è una tabella con la fotografia di un operatore correttamente vestito e un cerchio rosso attorno al polso, dove una manica si alza. Il corridoio è bianco, la luce è bianca, e l'unico suono è l'unità di trattamento dell'aria che spinge dodici metri cubi al secondo attraverso un filtro che rimuove tutto ciò che è più grande di un decimo di micron.
 
-Oltre la camera di compensazione c'è la linea, e la linea è quattro camere in fila, ciascuna grande quanto una piccola auto, ciascuna con un vetro spesso e un braccio robotico all'interno che si muove come qualcosa sott'acqua. È qui che Semicron costruisce moduli di potenza: un die in carburo di silicio saldato o sinterizzato su un substrato, cablato, incapsulato, testato. Un modulo è grande circa quanto un tascabile, va nell'inverter di un'auto elettrica o di un impianto solare o di un treno, e si vende a un prezzo che comprerebbe una buona cena per quattro persone. Lo stabilimento ne produce 12.000 a settimana.
+Oltre la camera di compensazione c'è la linea, e la linea è quattro camere in fila, ciascuna grande quanto una piccola auto, ciascuna con un vetro spesso e un braccio robotico al suo interno che si muove come qualcosa sott'acqua. È qui che Semicron costruisce moduli di potenza: un die in carburo di silicio saldato o sinterizzato su un substrato, cablato, incapsulato, testato. Un modulo è grande circa quanto un tascabile, va nell'inverter di un'auto elettrica o di un impianto solare o di un treno, e si vende a un prezzo che comprerebbe una buona cena per quattro persone. Lo stabilimento ne produce 12.000 a settimana.
 
 Lo Presti è l'ingegnere del rendimento, il che significa che il suo lavoro è un unico numero. Il numero è la proporzione di moduli che escono dalla linea conformi, ed è al 97,8 percento, e ogni decimo di punto vale circa 450 euro a settimana. Lo sa perché ha fatto l'aritmetica così tante volte che ora lo fa senza pensarci, come un conducente conosce la larghezza della sua auto. Un punto di rendimento sono 4.500 euro a settimana. Quattro punti sono uno stipendio.
 
@@ -28,9 +28,9 @@ Quindi lo stabilimento ispeziona tramite campionamento e fisica: raggi X per lo 
 
 ## Quattordici parametri
 
-Alle 10:12 lo schermo mostra una tendenza che Lo Presti ha aspettato undici mesi di vedere e sperava di non vedere mai.
+Alle 10:12 lo schermo mostra una tendenza che Lo Presti aspetta da undici mesi e sperava di non vedere mai.
 
-Il rendimento al primo passaggio della camera 3, su una finestra mobile degli ultimi sessanta moduli, è passato dal 97,8 al 96,9, e sta ancora scendendo. La finestra è piccola perché il sistema osserva al livello del modulo, non del turno, e una finestra di sessanta è circa un'ora e mezza di produzione su quella camera. Il numero non è ancora un disastro. È una pendenza.
+Il rendimento al primo passaggio della camera 3, su una finestra mobile degli ultimi sessanta moduli, è passato dal 97,8 al 96,9, e sta ancora scendendo. La finestra è piccola perché il sistema osserva al livello del modulo, non del turno, e una finestra di sessanta è circa un'ora e mezza di produzione su quella camera. Il numero non è ancora un disastro. È una pendenza. Questa è l'analisi predittiva nel suo senso ristretto e onesto: non una previsione sul mercato, ma una probabilità sui prossimi 140 moduli, calcolata da undici mesi di storia e dalla pendenza di una camera.
 
 Entro le 10:20 l'agente ha fatto tre cose, e la prima è quella che una persona non avrebbe fatto a quell'ora.
 
@@ -40,7 +40,7 @@ Ha messo in quarantena ciò che la camera 3 ha prodotto dalle 05:10, cioè 187 m
 
 E ha iniziato la correlazione, che è la parte di questo capitolo che conta, ed è il motivo per cui l'agente non è una dashboard.
 
-Un calo del rendimento su una camera può avere quaranta cause. La pasta, il substrato, il die, il profilo, l'azoto, la pompa, l'operatore, la calibrazione, l'umidità, l'età della pasta dopo lo scongelamento, la forza di posizionamento, la temperatura di sinterizzazione, il tasso di raffreddamento, la manipolazione, l'ESD, la pulizia dell'attrezzatura, il lotto di flussante, l'ugello, l'allineamento visivo, il tasso di perdita dell'atmosfera. Una persona le indaga nell'ordine della propria esperienza, il che è efficiente e distorto. Il sistema le indaga tutte insieme, perché ha i dati per tutte, e ha undici mesi di storia con cui confrontarle.
+Un calo del rendimento su una camera può avere quaranta cause. La pasta, il substrato, il die, il profilo, l'azoto, la pompa, l'operatore, la calibrazione, l'umidità, l'età della pasta dopo lo scongelamento, la forza di posizionamento, la temperatura di sinterizzazione, il tasso di raffreddamento, la manipolazione, l'ESD, la pulizia dell'attrezzatura, il lotto di flussante, l'ugello, l'allineamento visivo, il tasso di perdita dell'atmosfera. Una persona le indaga nell'ordine della propria esperienza, che è efficiente e distorto. Il sistema le indaga tutte insieme, perché ha i dati per tutte, e ha undici mesi di storia con cui confrontarle.
 
 Esamina quattordici parametri registrati a livello di modulo, e scopre che tredici di essi sono entro le loro bande normali per il periodo. Il quattordicesimo non è un parametro della macchina. È il punto di rugiada della camera bianca, ed è stato in aumento per tre giorni.
 
@@ -62,7 +62,7 @@ Questa è la frase che decide il pomeriggio. La specifica dice che un vuoto sott
 
 "È metà turno."
 
-Entro le 14:40 l'agente ha il meccanismo e i numeri, e ha fatto qualcosa che una persona avrebbe fatto più lentamente e meno completamente: ha calcolato quanto sarebbe costata l'escursione se fosse durata fino alla fine della settimana. Quattro virgola due punti di rendimento su 12.000 moduli sono 504 moduli. A circa 38 euro ciascuno, sono 19.000 euro a settimana, e la settimana non è l'unità che conta, perché un problema di rendimento trovato venerdì ha già prodotto un mese di prodotto.
+Entro le 14:40 l'agente ha il meccanismo e i numeri, e ha fatto qualcosa che una persona avrebbe fatto più lentamente e meno completamente: ha calcolato quanto sarebbe costata l'escursione se fosse continuata fino alla fine della settimana. Quattro virgola due punti di rendimento su 12.000 moduli sono 504 moduli. A circa 38 euro ciascuno, sono 19.000 euro a settimana, e la settimana non è l'unità che conta, perché un problema di rendimento trovato venerdì ha già prodotto un mese di prodotto.
 
 Alle 15:10 Lo Presti chiama il cliente, e questa è la decisione di cui il capitolo parla davvero.
 
@@ -108,13 +108,13 @@ Un MES tradizionale avrebbe trovato lo stesso difetto, e lo avrebbe trovato quat
 
 Alle 14:00, quando il turno si è chiuso, avrebbe calcolato il rendimento della camera 3 e scritto 93,6 percento nel rapporto di turno, accanto al 97,8 del giorno prima. È un buon numero da avere. È accurato, è tempestivo secondo gli standard del settore, ed è il numero che la riunione di produzione guarda mercoledì mattina.
 
-Quello che non avrebbe fatto è agire, per tre ragioni strutturali e non risolvibili comprando un MES migliore.
+Quello che non avrebbe fatto è agire, per tre ragioni strutturali e non risolvibili acquistando un MES migliore.
 
 La prima è l'aggregazione. Il rapporto di turno fa la media delle quattro camere, e la media è 96,8, e 96,8 contro una soglia di 96,5 è un numero che passa. La convenzione di reporting dello stabilimento nasconde il difetto, non per malizia ma per aritmetica: una media è un'affermazione su una popolazione, e il difetto è un'affermazione su una singola camera.
 
 La seconda è il tempismo. Un rapporto di turno è un documento sul passato, e il passato è dove un'escursione di rendimento è più economica da esaminare e più costosa da aver avuto. Tra le 10:12 e le 14:00, la camera 3 produce altri 140 moduli. Tra le 14:00 e la riunione di mercoledì mattina ne produce altri 600, perché il rapporto viene rivisto al mattino e la camera non viene fermata finché qualcuno non decide di fermarla. Entro venerdì, quando la correlazione è stata fatta manualmente da un ingegnere con altri tre problemi, 504 moduli sono interessati e alcuni sono stati spediti.
 
-La terza è il confine. Un MES tradizionale conosce i moduli. Non conosce il calendario degli audit del cliente, il protocollo di riqualificazione, il tempo aperto del lotto di pasta o il punto di rugiada della stanza, perché queste cose vivono in altri quattro sistemi e uno di essi è una cartella su un'unità condivisa. La domanda *quanto costa se dura fino a venerdì* richiede tutte queste cose, e la domanda *dovrei chiamare Ingrid Bauer oggi* richiede un'altra cosa che nessun MES ha mai avuto, che è l'autorità di decidere che un numero negativo vale una telefonata prima che valga un rapporto.
+La terza è il confine. Un MES tradizionale conosce i moduli. Non conosce il calendario degli audit del cliente, il protocollo di riqualificazione, il tempo aperto del lotto di pasta o il punto di rugiada della stanza, perché queste cose vivono in altri quattro sistemi e uno di essi è una cartella su un'unità condivisa. La domanda *quanto costa se continua fino a venerdì* richiede tutte queste cose, e la domanda *dovrei chiamare Ingrid Bauer oggi* richiede un'altra cosa che nessun MES ha mai avuto, che è l'autorità di decidere che un numero negativo vale una telefonata prima che valga un rapporto.
 
 La conseguenza non è che il cliente lo scopra. Il cliente lo scopre eventualmente, perché i moduli falliscono sul campo o perché il campionamento dell'audit trova i vuoti. La conseguenza è *quando* il cliente lo scopre, e se lo scopre dall'ingegnere del fornitore martedì pomeriggio o dal proprio revisore giovedì mattina. Il primo è un'azienda con un problema. Il secondo è un'azienda con un problema e l'abitudine di non menzionarlo, e il secondo è quello che perde il contratto da 6 milioni di euro.
 
@@ -126,7 +126,7 @@ L'aritmetica del rendimento è l'aritmetica di un'azienda che vive su un margine
 
 La riqualificazione costa 36 ore della camera 3 e una scansione completa di tutto ciò che produce in quelle ore, e i lotti sono vendibili se passano, quindi il costo è l'ispezione e il ritardo piuttosto che la capacità. I moduli trattenuti sono 187, e la scansione trova vuoti in dodici dei primi quaranta, due dei quali fuori specifica, e il resto rientra nel flusso dopo l'ispezione. L'intera intervento, in denaro, è inferiore a 15.000 euro.
 
-L'alternativa non sono 19.000 euro. L'alternativa è il numero che non appare in nessun rapporto: il contratto. Sei milioni all'anno, con un cliente che fa audit due volte all'anno e che ha un concorrente in Malesia, e una constatazione dell'audit che dice che il fornitore sapeva di un'escursione di rendimento martedì e non l'ha comunicata finché il revisore non ha chiesto. Quella constatazione non cancella il contratto giovedì. Cambia la prossima negoziazione, e quella dopo, e sposta il secondo numero di parte in Malesia in primavera, e i 19.000 euro diventano il numero più piccolo della storia.
+L'alternativa non sono 19.000 euro. L'alternativa è il numero che non appare in nessun rapporto: il contratto. Sei milioni all'anno, con un cliente che effettua audit due volte all'anno e che ha un concorrente in Malesia, e una constatazione dell'audit che dice che il fornitore sapeva di un'escursione di rendimento martedì e non l'ha comunicata finché il revisore non ha chiesto. Quella constatazione non cancella il contratto giovedì. Cambia la prossima negoziazione, e quella dopo, e sposta il secondo numero di parte in Malesia in primavera, e i 19.000 euro diventano il numero più piccolo della storia.
 
 ## Un numero che nessuno ricordava
 
@@ -136,7 +136,7 @@ Nel giugno 1994 un matematico di nome Thomas Nicely, al Lynchburg College in Vir
 
 La prima risposta di Intel fu dire che l'errore era insignificante e che solo un piccolo numero di utenti lo avrebbe mai incontrato, e offrire processori sostitutivi a quegli utenti che potevano dimostrare di essere stati colpiti. Quella risposta era difendibile sull'aritmetica e catastrofica in pubblico. La storia uscì sulla stampa di settore, poi sulla stampa generale, poi in televisione, e entro dicembre l'azienda si era invertita e offriva un sostituto a chiunque lo chiedesse. Accantonò 475 milioni di dollari, e sostituì un processore che era stato, nel senso tecnico stretto, solo leggermente sbagliato.
 
-La lezione non è che Intel avrebbe dovuto progettare una tabella migliore. È che un difetto e un difetto noto sono due prodotti diversi. Il primo è un problema di ingegneria, e i problemi di ingegneria si risolvono con una correzione e una tabella di marcia. Il secondo è un problema di fiducia, e la fiducia non si risolve con una tabella di marcia. Un'azienda che dice *abbiamo trovato qualcosa, ecco cos'è, ecco cosa abbiamo fatto* è un'azienda con un difetto. Un'azienda che dice *l'errore è insignificante* è un'azienda di cui nessuno crede alla frase successiva.
+La lezione non è che Intel avrebbe dovuto progettare una tabella migliore. È che un difetto e un difetto noto sono due prodotti diversi. Il primo è un problema di ingegneria, e i problemi di ingegneria si risolvono con una correzione e una pianificazione. Il secondo è un problema di fiducia, e la fiducia non si risolve con una pianificazione. Un'azienda che dice *abbiamo trovato qualcosa, ecco cos'è, ecco cosa abbiamo fatto* è un'azienda con un difetto. Un'azienda che dice *l'errore è insignificante* è un'azienda di cui nessuno crede alla frase successiva.
 
 La seconda storia riguarda un diverso tipo di esposizione, ed è arrivata diciassette anni dopo.
 
@@ -148,4 +148,4 @@ Giovedì alle nove, l'auditor di Ingrid Bauer siede nella sala riunioni di Semic
 
 L'auditor legge la correlazione, il blocco, la riqualificazione e i risultati della scansione, e fa una domanda, che è se i dieci moduli sotto la specifica siano stati spediti. Non lo erano. Scrive qualcosa, e l'audit passa ai registri di calibrazione, e il contratto non viene più menzionato per un anno.
 
-Il rendimento è un numero, e per trent'anni è stato il numero da cui un produttore conto terzi viene giudicato. Il carbonio sta diventando uno anche lui, e sta arrivando nella stessa forma: un numero che è sottoposto a revisione, di cui un cliente chiede, ed è più economico da decidere che da riferire.
+Il rendimento è un numero, e per trent'anni è stato il numero da cui un produttore conto terzi viene giudicato. Il carbonio sta diventando uno anche lui, e sta arrivando nella stessa forma: un numero che viene controllato, di cui un cliente chiede, e che è più economico decidere che riferire.

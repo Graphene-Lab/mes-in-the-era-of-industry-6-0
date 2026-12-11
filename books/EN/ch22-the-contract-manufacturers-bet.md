@@ -30,7 +30,7 @@ So the plant inspects by sampling and by physics: X-ray for the solder layer, sc
 
 At 10:12 the screen shows a trend that Lo Presti has been waiting eleven months to see and hoped never to see.
 
-Chamber 3's first-pass yield, on a rolling window of the last sixty modules, has moved from 97.8 to 96.9, and it is still moving. The window is small because the system watches at the level of the module, not the shift, and a window of sixty is about an hour and a half of production on that chamber. The number is not yet a disaster. It is a slope.
+Chamber 3's first-pass yield, on a rolling window of the last sixty modules, has moved from 97.8 to 96.9, and it is still moving. The window is small because the system watches at the level of the module, not the shift, and a window of sixty is about an hour and a half of production on that chamber. The number is not yet a disaster. It is a slope. This is predictive analytics in its narrow, honest sense: not a forecast about the market, but a probability about the next 140 modules, computed from eleven months of history and the slope of one chamber.
 
 By 10:20 the agent has done three things, and the first one is the one a person would not have done at that hour.
 

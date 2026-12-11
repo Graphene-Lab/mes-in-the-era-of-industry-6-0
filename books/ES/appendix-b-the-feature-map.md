@@ -1,7 +1,7 @@
 # Apéndice B --- El mapa de características
 
 
-Este apéndice es el balance. Cada capacidad listada en el informe de trabajo detrás de este libro --- la lista que se espera que un MES serio cubra --- aparece aquí, con una descripción en lenguaje sencillo y el capítulo donde el libro la trata. El mapa no es una especificación y no es una tarjeta de puntuación. Es una forma para que el lector pase de una capacidad que le importa a la parte del argumento que la discute.
+Este apéndice es el balance. Cada capacidad enumerada en el informe de trabajo detrás de este libro --- la lista que se espera que un MES serio cubra --- aparece aquí, con una descripción en lenguaje sencillo y el capítulo donde el libro la trata. El mapa no es una especificación ni es una tarjeta de puntuación. Es una forma para que el lector pase de una capacidad que le importa a la parte del argumento que la discute.
 
 Una palabra sobre la forma de la lista. La primera parte recopila las capacidades que se espera que tenga cualquier sistema de ejecución de fabricación, sea lo que sea que fabrique. La segunda parte recopila las capacidades que cambian con la forma de producción: una fábrica de vidrio y una planta farmacéutica no necesitan el mismo MES, y la diferencia no es cuestión de grado. La última sección de la segunda parte es la conclusión que la lista misma implica: no existe un MES universal, solo un portafolio de capacidades adaptadas a una empresa.
 
@@ -13,7 +13,7 @@ Una palabra sobre la forma de la lista. La primera parte recopila las capacidade
 
 **Asignación y despacho de órdenes de trabajo.** Enviar la instrucción correcta a la estación, operador o centro de trabajo correcto. *Dónde:* Capítulos 10 y 17.
 
-**Gestión de trabajo en proceso.** Visibilidad en tiempo real de dónde está realmente cada pedido y cada componente. *Dónde:* Capítulos 10 y 17.
+**Gestión de trabajo en proceso.** Visibilidad en tiempo real de dónde se encuentra realmente cada pedido y cada componente. *Dónde:* Capítulos 10 y 17.
 
 **Gestión de recursos y mano de obra.** Asignar máquinas, equipos, habilidades y carga de trabajo sin sobrecargar ninguno. *Dónde:* Capítulos 10 y 26.
 
@@ -68,12 +68,12 @@ Una palabra sobre la forma de la lista. La primera parte recopila las capacidade
 
 **Análisis prescriptivo y de procesos.** Identificar cuellos de botella y prescribir la acción que los elimina. *Dónde:* Capítulo 25.
 
-**Inteligencia de procesos.** Minar el proceso tal como se ejecuta realmente y compararlo con el diseño. *Dónde:* Capítulo 25.
+**Inteligencia de procesos.** Extraer el proceso tal como se ejecuta realmente y compararlo con el diseño. *Dónde:* Capítulo 25.
 
 **Grafo de conocimiento y tejido de datos.** Enlaces semánticos entre pedidos, materiales, máquinas, personas y defectos. *Dónde:* Capítulo 25.
 
 
-**Acceso a datos en lenguaje natural.** Preguntar al MES, al historiador y al análisis en palabras comunes. *Dónde:* Capítulo 25.
+**Acceso a datos en lenguaje natural.** Preguntar al MES, al historiador y al análisis con palabras comunes. *Dónde:* Capítulo 25.
 
 **Generación automática de informes e interfaz de usuario.** Producir el informe operativo o panel que una pregunta necesita. *Dónde:* Capítulos 12 y 25.
 
@@ -125,9 +125,9 @@ Una palabra sobre la forma de la lista. La primera parte recopila las capacidade
 **Contexto semántico y grafo de conocimiento.** Organizar datos por relación, no solo por la jerarquía ISA-95. *Dónde:* Capítulos 9 y 25.
 
 
-**Arquitectura nativa de la nube y contenedorizada.** Implementación en Kubernetes, alta disponibilidad, actualizaciones simplificadas. *Dónde:* Capítulo 7.
+**Arquitectura nativa de la nube y contenedorizada.** Despliegue en Kubernetes, alta disponibilidad, actualizaciones simplificadas. *Dónde:* Capítulo 7.
 
-**Implementación híbrida borde-nube.** Funciones críticas en las instalaciones, análisis en la nube. *Dónde:* Capítulo 7.
+**Despliegue híbrido borde-nube.** Funciones críticas en las instalaciones, análisis en la nube. *Dónde:* Capítulo 7.
 
 
 ### Realidad aumentada, XR y soporte al operador
@@ -227,11 +227,11 @@ Una palabra sobre la forma de la lista. La primera parte recopila las capacidade
 **Planificación de capacidad finita y conflictos de proyecto.** Asignar recursos escasos por prioridad, fecha límite, dependencia y riesgo. *Dónde:* Capítulo 16.
 
 
-**Control de costos del proyecto en tiempo real.** Atribuir materiales, mano de obra, subcontratación y energía al proyecto, y ver la desviación temprano. *Dónde:* Capítulo 16.
+**Control de costos de proyecto en tiempo real.** Atribuir materiales, mano de obra, subcontratación y energía al proyecto, y ver la desviación temprano. *Dónde:* Capítulo 16.
 
 **Documentación técnica como única fuente de verdad.** Dibujos, especificaciones y procedimientos de prueba vinculados a la unidad en construcción. *Dónde:* Capítulo 16.
 
-**Gestión de Critical Chain.** Proteger fechas críticas bajo incertidumbre estructural en lugar de optimizar el ritmo de la línea. *Dónde:* Capítulo 16.
+**Gestión de Critical Chain.** Proteger fechas críticas bajo incertidumbre estructural en lugar de optimizar el ritmo de línea. *Dónde:* Capítulo 16.
 
 **Serialización nativa de unidades.** Cada máquina o planta es una entidad serializada con un historial completo. *Dónde:* Capítulo 16.
 
@@ -240,9 +240,9 @@ Una palabra sobre la forma de la lista. La primera parte recopila las capacidade
 
 **Variabilidad por trabajo y por recurso.** Rendimiento distinguido por trabajo, por máquina y por la combinación. *Dónde:* Capítulo 17.
 
-**Ruteo detallado y cambios frecuentes.** Secuencias complejas, operaciones externas, cambios estructurados y cambios de herramienta. *Dónde:* Capítulo 17.
+**Ruteo detallado y configuraciones frecuentes.** Secuencias complejas, operaciones externas, configuración estructurada y cambios de herramienta. *Dónde:* Capítulo 17.
 
-**Programación de capacidad finita bajo fragmentación.** Asignar diferentes trabajos a recursos compartidos bajo restricciones de precedencia, utillaje y cambio. *Dónde:* Capítulo 17.
+**Programación de capacidad finita bajo fragmentación.** Asignar diferentes trabajos a recursos compartidos bajo restricciones de precedencia, utillaje y configuración. *Dónde:* Capítulo 17.
 
 **Trazabilidad de trabajo y número de serie.** Reconstruir el historial de cada pieza o trabajo, incluyendo operaciones subcontratadas. *Dónde:* Capítulo 17.
 
@@ -280,3 +280,5 @@ Una palabra sobre la forma de la lista. La primera parte recopila las capacidade
 Lea la tercera columna y aparece un patrón. Las capacidades no están distribuidas uniformemente. Un pequeño número de capítulos --- 8, 9, 10, 13, 25 y 27 --- llevan la arquitectura, porque la arquitectura es donde las capacidades se hacen posibles. Las diez fábricas llevan el resto, porque una capacidad solo es real cuando una planta la usa en una mala noche.
 
 El mapa también muestra lo que la lista no puede mostrar: ninguna de estas capacidades, por sí sola, decide nada. Un programa es una propuesta. Un rastro es un recuerdo. Un OEE es una puntuación. La decisión es el acto que los convierte en producción, y el acto es de lo que este libro ha tratado.
+
+Las dos entradas arquitectónicas que la primera edición dejó implícitas ahora se tratan en sus propias secciones: *Estudio de agentes y orquestación multiagente* en **Un agente o varios** (Capítulo 10), y *Componibilidad y microservicios* en **Las partes que se pueden reemplazar** (Capítulo 13). El índice apunta allí porque la distinción entre un agente y varios, y entre un complemento y un servicio, es arquitectónica, no cosmética.

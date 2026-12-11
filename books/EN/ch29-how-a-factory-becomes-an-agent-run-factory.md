@@ -38,7 +38,7 @@ The week costs about €9,000, mostly in two people's time, and it produces a do
 
 The second week produces the tool, and the tool is smaller than anybody expects.
 
-The plant's data is already there, in a historian, in the MES, in the maintenance system, in the ERP, and the job of the tool is not to collect it. The job of the tool is to expose the twenty or so things the agent needs to know and the six things it is allowed to do, in the plant's own language, with the plant's own names.
+The plant's data is already there, in a historian, in the MES, in the maintenance system, in the ERP, and the job of the tool is not to collect it. The job of the tool is to expose the twenty or so things the agent needs to know and the six things it is allowed to do, in the plant's own language, with the plant's own names. The list of capabilities is a portfolio, not a checklist: the plant selects the twenty that carry its form of production and leaves the rest on the shelf, and the selection is the strategy.
 
 The twenty things are dull: the pull rate, the zone temperatures, the cullet ratio of the current batch, the article on the line, the station cycle times, the changeover plan for the next twelve hours, the mould sets and their warm-up state, the maintenance work orders open on the line, the technician on call, the customer dates for the orders in the next week. The six things are the ones that matter, and they are written on one page, and the page is the envelope.
 

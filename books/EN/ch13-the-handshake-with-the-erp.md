@@ -52,6 +52,12 @@ A direct database write does none of that. It sets a number in a column, and the
 
 ![Diagram](../../assets/diagrams/d13-erp-boundary.svg)
 
+## The Parts That Can Be Replaced
+
+The handshake is not one program. It is a set of services with one contract each: the API gateway that authenticates the agent, the historian that answers what the plant measured, the document engine that turns an order into a PDF, the voice bridge that turns a call into a transcript, the Odoo instance that owns the transaction. Each of them can be replaced without rewriting the others, and that is what composability means in practice. It is also why the word microservice is not a fashion in this chapter: a service is small enough to be understood, replaced and tested by one person, and the contract between two services is the only thing that has to stay stable.
+
+Interoperability is the same idea seen from the outside. The plant does not buy one monolith and adapt to it; it keeps Odoo for the money, the historian for the process, the document engine for the law, and it asks the agent to compose them. The composition is the product. The services are the parts.
+
 ## The Three Owners
 
 The boundary disputes are always the same three, and the table is the shortest way to settle them.
